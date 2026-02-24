@@ -13,21 +13,30 @@
     bottom: ['#EC4899', '#EC4899', '#EC4899', '#EC4899', '#EC4899', '#EC4899', '#EC4899', '#EC4899', '#EC4899'],
   };
 
-  const SIZE = 38;  // size of each mini cube
-  const GAP = 4;    // gap between cubes
+  // Responsive sizing
+  const w = window.innerWidth;
+  let SIZE, GAP, HALF, RADIUS;
+
+  if (w <= 480) {
+    SIZE = 26; GAP = 3; HALF = 13; RADIUS = 3;
+  } else if (w <= 768) {
+    SIZE = 32; GAP = 3; HALF = 16; RADIUS = 4;
+  } else {
+    SIZE = 38; GAP = 4; HALF = 19; RADIUS = 5;
+  }
+
   const STEP = SIZE + GAP;
-  const OFFSET = STEP; // center offset (so middle cube is at 0,0,0)
 
-  // Escape cube position (corner: x=2, y=0, z=2 → top-front-right)
+  // Escape cube position (corner: x=2, y=0, z=2)
   const ESCAPE_X = 2, ESCAPE_Y = 0, ESCAPE_Z = 2;
-
-  let cubeIndex = 0;
 
   for (let y = 0; y < 3; y++) {
     for (let z = 0; z < 3; z++) {
       for (let x = 0; x < 3; x++) {
         const cube = document.createElement('div');
         cube.className = 'mini-cube';
+        cube.style.width = SIZE + 'px';
+        cube.style.height = SIZE + 'px';
 
         const tx = (x - 1) * STEP;
         const ty = (y - 1) * STEP;
@@ -37,34 +46,40 @@
         cube.style.setProperty('--home-pos', homeTransform);
         cube.style.transform = homeTransform;
 
-        // Is this the escaping cube?
         if (x === ESCAPE_X && y === ESCAPE_Y && z === ESCAPE_Z) {
           cube.classList.add('escaping');
         }
 
-        // Create 6 faces
         const faces = ['front', 'back', 'right', 'left', 'top', 'bottom'];
         faces.forEach((dir) => {
           const face = document.createElement('div');
           face.className = `face face-${dir}`;
+          face.style.width = SIZE + 'px';
+          face.style.height = SIZE + 'px';
+          face.style.borderRadius = RADIUS + 'px';
 
-          // Pick color from palette based on cube position
+          // Position each face dynamically
+          switch (dir) {
+            case 'front': face.style.transform = `translateZ(${HALF}px)`; break;
+            case 'back': face.style.transform = `rotateY(180deg) translateZ(${HALF}px)`; break;
+            case 'right': face.style.transform = `rotateY(90deg) translateZ(${HALF}px)`; break;
+            case 'left': face.style.transform = `rotateY(-90deg) translateZ(${HALF}px)`; break;
+            case 'top': face.style.transform = `rotateX(90deg) translateZ(${HALF}px)`; break;
+            case 'bottom': face.style.transform = `rotateX(-90deg) translateZ(${HALF}px)`; break;
+          }
+
           const colorIndex = y * 3 + x;
           face.style.background = palette[dir][colorIndex];
-
-          // Add subtle inner shadow for depth
           face.style.boxShadow = 'inset 0 0 0 1px rgba(255,255,255,0.18)';
 
           cube.appendChild(face);
         });
 
         assembly.appendChild(cube);
-        cubeIndex++;
       }
     }
   }
 
-  // Position the assembly so it's centered
   assembly.style.transformOrigin = 'center center';
 })();
 
@@ -73,6 +88,9 @@
 (function () {
   const stage = document.getElementById('cubeStage');
   if (!stage) return;
+
+  // Skip parallax on touch devices
+  if ('ontouchstart' in window) return;
 
   let mx = 0, my = 0, cx = 0, cy = 0;
 
@@ -94,6 +112,9 @@
 (function () {
   const pill = document.querySelector('.pill');
   if (!pill) return;
+
+  // Skip on touch devices
+  if ('ontouchstart' in window) return;
 
   pill.addEventListener('mousemove', (e) => {
     const r = pill.getBoundingClientRect();

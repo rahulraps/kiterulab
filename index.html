@@ -4,189 +4,67 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Domino's Sales Coach - Master your sales skills with AI-powered training">
-  <title>Domino's Pizza | Sales Coach Training</title>
+  <meta name="description" content="Kiterulab — Something incredible is being built.">
+  <title>Kiteru Lab</title>
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml"
-    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍕</text></svg>">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
 
-  <!-- Stylesheet -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
   <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-  <!-- Fixed Header -->
-  <header class="main-header">
-    <div class="delivery-bar">
-      <div class="delivery-container">
-        <div class="location-selector">
-          <span>📍</span>
-          <span class="location-text">Select Location for Delivery</span>
-          <button class="location-btn">CHANGE</button>
-        </div>
-        <div class="user-actions">
-          <!-- Placeholder for user account/cart -->
-        </div>
-      </div>
+  <!-- Subtle dot grid -->
+  <div class="dot-grid"></div>
+
+  <!-- Main content -->
+  <main class="main">
+
+    <!-- Brand -->
+    <div class="brand" data-animate="1">
+      <svg class="brand-mark" width="30" height="30" viewBox="0 0 30 30" fill="none">
+        <rect x="2" y="2" width="26" height="26" rx="7" fill="#F97316" />
+        <path d="M10 15L15 10L20 15L15 20Z" fill="white" opacity="0.9" />
+      </svg>
+      <span class="brand-name">Kiteru Lab</span>
     </div>
 
-    <div class="service-options">
-      <div class="service-tab active">
-        Delivery
-        <span class="service-subtext">30 MINS</span>
-      </div>
-      <div class="service-tab">
-        Takeaway
-        <span class="service-subtext">PICK UP</span>
-      </div>
-      <div class="service-tab">
-        Dine-in
-        <span class="service-subtext">EAT IN</span>
-      </div>
+    <!-- Announcement pill -->
+    <div class="pill" data-animate="2">
+      <span class="pill-dot"></span>
+      <span>We're building something extraordinary</span>
     </div>
 
-    <!-- Category Navigation -->
-    <nav class="category-nav">
-      <div class="category-list">
-        <div class="category-item active">
-          <div class="category-img-wrapper">
-            <!-- Using a crop of the category icons image for demo purposes -->
-            <img src="images/category-icons.png" alt="Best Sellers" class="category-img"
-              style="object-fit: cover; object-position: 0 0;">
-          </div>
-          <span class="category-label">Best Sellers</span>
-        </div>
-        <div class="category-item">
-          <div class="category-img-wrapper">
-            <img src="images/category-icons.png" alt="Veg Pizza" class="category-img"
-              style="object-fit: cover; object-position: 20% 0;">
-          </div>
-          <span class="category-label">Veg Pizza</span>
-        </div>
-        <div class="category-item">
-          <div class="category-img-wrapper">
-            <img src="images/category-icons.png" alt="Non-Veg Pizza" class="category-img"
-              style="object-fit: cover; object-position: 40% 0;">
-          </div>
-          <span class="category-label">Non-Veg</span>
-        </div>
-        <div class="category-item">
-          <div class="category-img-wrapper">
-            <img src="images/category-icons.png" alt="Sides" class="category-img"
-              style="object-fit: cover; object-position: 60% 0;">
-          </div>
-          <span class="category-label">Sides</span>
-        </div>
-        <div class="category-item">
-          <div class="category-img-wrapper">
-            <img src="images/category-icons.png" alt="Drinks" class="category-img"
-              style="object-fit: cover; object-position: 80% 0;">
-          </div>
-          <span class="category-label">Drinks</span>
-        </div>
-        <div class="category-item">
-          <div class="category-img-wrapper">
-            <img src="images/category-icons.png" alt="Desserts" class="category-img"
-              style="object-fit: cover; object-position: 100% 0;">
-          </div>
-          <span class="category-label">Desserts</span>
-        </div>
+    <!-- 3x3x3 Cube Assembly -->
+    <div class="cube-stage" id="cubeStage" data-animate="3">
+      <div class="cube-assembly" id="cubeAssembly">
+        <!-- 27 small cubes generated by JS -->
       </div>
-    </nav>
-  </header>
+      <div class="cube-shadow"></div>
+    </div>
 
-  <!-- Main Content -->
-  <main>
+    <!-- Heading -->
+    <h1 class="heading" data-animate="4">
+      Something's Cooking<span class="dot">.</span>
+    </h1>
 
-    <!-- Home Section (Visible by default) -->
-    <section id="homeSection">
-      <!-- What's New Banner -->
-      <section class="whats-new-section">
-        <div class="container">
-          <h2 class="section-heading">What's New</h2>
-          <div class="promo-banner">
-            <img src="images/whats-new-banner.png" alt="New Pizza Offers" class="promo-img">
-          </div>
-        </div>
-      </section>
+    <!-- Subtitle -->
+    <p class="subtitle" data-animate="5">
+      We're crafting the future, one pixel at a time.
+    </p>
 
-      <!-- Training Hero Section -->
-      <section class="training-hero">
-        <div class="container">
-          <h1 class="training-title">Domino's Sales Coach</h1>
-          <p class="training-subtitle">Master your sales skills with our AI-powered training platform. Click the pizza
-            below to start your session.</p>
+    <!-- Status -->
+    <div class="status" data-animate="6">
+      <span class="status-indicator"></span>
+      <span class="status-text">In Development</span>
+    </div>
 
-          <a href="training.html" class="pizza-training-container" style="display: block; text-decoration: none;">
-            <img src="images/training-pizza.png" alt="Start Training" class="training-pizza-img">
-            <div class="click-overlay">
-              <span class="click-text">START TRAINING</span>
-              <span class="click-icon">▶</span>
-            </div>
-          </a>
-        </div>
-      </section>
-
-      <!-- Bestsellers Section -->
-      <section class="bestsellers-section">
-        <div class="container">
-          <div class="crown-icon">👑</div>
-          <h2 class="bestsellers-title">Top 10 Bestsellers</h2>
-
-          <div class="bestsellers-grid">
-            <!-- Bestseller 1 -->
-            <div class="bestseller-card">
-              <div class="bestseller-img"
-                style="background-image: url('images/category-icons.png'); background-size: cover; background-position: center;">
-              </div>
-              <div class="bestseller-info">
-                <h3 class="bestseller-name">Farmhouse</h3>
-                <div class="bestseller-price">$12.99</div>
-                <button class="btn-add">ADD TO CART</button>
-              </div>
-            </div>
-
-            <!-- Bestseller 2 -->
-            <div class="bestseller-card">
-              <div class="bestseller-img"
-                style="background-image: url('images/category-icons.png'); background-size: cover; background-position: left;">
-              </div>
-              <div class="bestseller-info">
-                <h3 class="bestseller-name">Peppy Paneer</h3>
-                <div class="bestseller-price">$11.99</div>
-                <button class="btn-add">ADD TO CART</button>
-              </div>
-            </div>
-
-            <!-- Bestseller 3 -->
-            <div class="bestseller-card">
-              <div class="bestseller-img"
-                style="background-image: url('images/category-icons.png'); background-size: cover; background-position: right;">
-              </div>
-              <div class="bestseller-info">
-                <h3 class="bestseller-name">Veg Extravaganza</h3>
-                <div class="bestseller-price">$14.99</div>
-                <button class="btn-add">ADD TO CART</button>
-              </div>
-            </div>
-
-            <!-- Bestseller 4 -->
-            <div class="bestseller-card">
-              <div class="bestseller-img"
-                style="background-image: url('images/category-icons.png'); background-size: cover; background-position: top;">
-              </div>
-              <div class="bestseller-info">
-                <h3 class="bestseller-name">Chicken Dominator</h3>
-                <div class="bestseller-price">$15.99</div>
-                <button class="btn-add">ADD TO CART</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-    </section>
   </main>
 
   <script src="script.js"></script>

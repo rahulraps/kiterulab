@@ -1,13 +1,26 @@
+import type { Metadata } from "next";
+import { OG, PLAY, SITE } from "./site";
 import Link from "next/link";
 import CubeAssembly from "./components/CubeAssembly";
 import SoonShelf from "./components/SoonShelf";
 import styles from "./home.module.css";
 
-const PLAY = "/stories/ramayana";
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+  openGraph: { title: "Play the Ramayana Story Online, Free", description: "Narrated in Hindi and English. No download.", url: "/", images: [{ url: OG, width: 1200, height: 630 }] },
+  twitter: { card: "summary_large_image", images: [OG] },
+};
+
+const DATA = [
+  { "@context": "https://schema.org", "@type": "Organization", name: "Kiteru Lab", url: SITE, logo: `${SITE}/icon.png` },
+  { "@context": "https://schema.org", "@type": "WebSite", name: "Kiteru Lab", url: SITE, inLanguage: ["en", "hi"] },
+];
+
 
 export default function Home() {
   return (
     <div className={styles.page}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(DATA) }} />
       <div className="dot-grid"></div>
       <header className={styles.nav}>
         <Link href="/" className={styles.brand}>
@@ -48,7 +61,7 @@ export default function Home() {
         <div className={styles.feature}>
           <a href={PLAY} className={styles.ramayana}>
             <h2>Ramayana</h2>
-            <p>Ravana asks Lord Brahma for a boon, and Lord Vishnu comes to Ayodhya as Shri Rama.</p>
+            <p>The whole story in twelve phases, from Ravana&apos;s boon to the lamps of Ayodhya.</p>
             <span className={styles.play}>Begin the story</span>
           </a>
         </div>
@@ -58,6 +71,8 @@ export default function Home() {
 
       <footer className={styles.foot}>
         <span>© 2026 Kiteru Lab</span>
+        <Link href="/stories/ramayana/story">Ramayana story in English</Link>
+        <Link href="/stories/ramayana/kahani" lang="hi">रामायण की कहानी</Link>
         <Link href="/stories">Stories</Link>
       </footer>
     </div>

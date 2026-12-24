@@ -233,7 +233,7 @@
 
 .rail .ready {
   background: linear-gradient(to top, rgba(12, 6, 3, 0.88), rgba(12, 6, 3, 0.05)),
-    url("/stories/ramayana/img/flat_fires.jpg") center / cover;
+    var(--im) center / cover;
   color: rgba(255, 255, 255, 0.88);
 }
 
@@ -248,22 +248,6 @@
   font-size: 17px;
   font-weight: 600;
   color: #fff;
-}
-
-.state {
-  position: absolute;
-  top: 16px;
-  right: 16px;
-  padding: 3px 11px;
-  border-radius: 12px;
-  font-size: 13px;
-  background: rgba(0, 0, 0, 0.35);
-}
-
-.ready .state {
-  background: #fff;
-  color: #17110c;
-  font-weight: 600;
 }
 
 .foot {
@@ -292,4 +276,17 @@
   .play {
     transition: none;
   }
+}
+
+.read {
+  margin: 26px clamp(18px, 4vw, 56px) 0;
+  font-size: 17px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.page .read a {
+  color: #fff;
+  text-decoration: underline;
+  text-decoration-color: #ffcf86;
+  text-underline-offset: 5px;
 }

@@ -86,14 +86,11 @@
   position: relative;
   margin-top: -72px;
   padding: 0 clamp(18px, 4vw, 56px);
-  display: grid;
-  grid-template-columns: minmax(0, 2.1fr) minmax(0, 1fr);
-  gap: 16px;
 }
 
 .card {
   position: relative;
-  min-height: 440px;
+  min-height: 500px;
   border-radius: 34px;
   padding: 24px;
   overflow: hidden;
@@ -135,15 +132,6 @@
   transform: scale(1.045);
 }
 
-.next {
-  background: linear-gradient(to top, rgba(8, 9, 14, 0.9), rgba(8, 9, 14, 0.35)),
-    url("/stories/ramayana/img/flat_fires.jpg") 78% center / cover;
-}
-
-.next p {
-  margin-bottom: 0;
-}
-
 .tag {
   position: absolute;
   top: 18px;
@@ -183,7 +171,7 @@
 
 /* Twelve phases */
 .phases {
-  padding: 84px 0 40px;
+  padding: 72px 0 40px;
 }
 
 .phases h2,
@@ -293,17 +281,9 @@
     min-height: 66svh;
   }
 
-  .cards {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
   .card {
     min-height: 400px;
     padding: 20px;
-  }
-
-  .next {
-    min-height: 210px;
   }
 }
 

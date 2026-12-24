@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import SoonShelf from "../components/SoonShelf";
 import styles from "./stories.module.css";
 
 export const metadata: Metadata = {
   title: "Kiteru Lab Stories",
   description:
-    "Old stories you can play. Start with the Ramayana, narrated in English and Hindi.",
+    "The stories we grew up with, told with care in English and Hindi. Begin with the Ramayana.",
   openGraph: {
     title: "Kiteru Lab Stories",
-    description: "Old stories you can play. Start with the Ramayana.",
+    description: "The stories we grew up with, told with care.",
     images: ["/stories/ramayana/img/flat_lanka.jpg"],
   },
   metadataBase: new URL(
@@ -20,18 +21,18 @@ export const metadata: Metadata = {
 const PLAY = "/stories/ramayana";
 
 const PHASES = [
-  ["The loophole", "Ravana's boon, and why Rama had to be human"],
-  ["The boy and the bow", "Vishvamitra, Tataka, and Shiva's bow at Mithila"],
+  ["Ravana's boon", "Why Lord Vishnu came to us as Shri Rama"],
+  ["The prince and the bow", "Sage Vishvamitra, and Lord Shiva's bow at Mithila"],
   ["Two promises", "Manthara, Kaikeyi, and the night the crown was lost"],
-  ["Into the forest", "The river, a father's death, and Bharata's sandals"],
-  ["The golden deer", "Shurpanakha, Maricha, and the abduction"],
-  ["Friends in exile", "Jatayu, Shabari, Hanuman, and the hard case of Vali"],
-  ["The leap", "Hanuman remembers his strength and finds Sita"],
+  ["Into the forest", "A father's grief, and Bharata's devotion"],
+  ["The golden deer", "Maricha's disguise, and how Mata Sita was taken"],
+  ["Friends in exile", "Jatayu, Mata Shabari, Hanuman ji, and Vali's question"],
+  ["The leap", "Hanuman ji remembers his strength and finds Mata Sita"],
   ["The bridge", "Vibhishana's choice, the ocean, and Nala's bridge"],
   ["The war of brothers", "Kumbhakarna, Indrajit, and the mountain of herbs"],
-  ["The last arrow", "Rama and Ravana, human against boon"],
-  ["The return", "Sita's fire, the flying chariot, and the lamps"],
-  ["What the city said", "Sita's exile, Lava and Kusha, and the earth"],
+  ["The last arrow", "Shri Rama faces Ravana"],
+  ["The return", "Mata Sita's courage, the Pushpaka, and the lamps"],
+  ["What the city said", "Mata Sita, Lava and Kusha"],
 ];
 
 export default function StoriesPage() {
@@ -47,21 +48,21 @@ export default function StoriesPage() {
             </svg>
             Kiteru Lab
           </a>
-          <a href="#phases" className={styles.glass}>
-            All phases
+          <a href="#soon" className={styles.glass}>
+            Coming soon
           </a>
         </header>
         <div className={styles.heroText}>
           <h1>Kiteru Lab Stories</h1>
-          <p>Old stories you can play, in English and Hindi.</p>
+          <p>The stories we grew up with, told with care in English and Hindi.</p>
         </div>
       </section>
 
       <section className={styles.cards} aria-label="Stories">
         <a href={PLAY} className={`${styles.card} ${styles.ramayana}`}>
-          <span className={styles.tag}>Play now</span>
+          <span className={styles.tag}>Begin now</span>
           <h2>Ramayana</h2>
-          <p>Phase one: The loophole. About three minutes, with a full voice cast.</p>
+          <p>Phase one: Ravana&apos;s boon, and the birth of Shri Rama. About three minutes.</p>
           <span className={styles.play}>
             Begin the story
             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -69,12 +70,9 @@ export default function StoriesPage() {
             </svg>
           </span>
         </a>
-        <div className={`${styles.card} ${styles.next}`}>
-          <span className={styles.tag}>Soon</span>
-          <h2>Mahabharata</h2>
-          <p>It comes after the Ramayana is complete.</p>
-        </div>
       </section>
+
+      <SoonShelf />
 
       <section className={styles.phases} id="phases">
         <h2>The Ramayana, in twelve phases</h2>

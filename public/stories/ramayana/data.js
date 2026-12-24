@@ -1,6 +1,6 @@
 window.TX={
 mark:["Ramayana","रामायण"],map:["Phases","पड़ाव"],scroll:["Scroll","स्क्रॉल करें"],close:["Close","बंद करें"],title:["Ramayana","रामायण"],
-intro:["Phase one: The loophole. About three minutes.","पहला पड़ाव: एक चूक। लगभग तीन मिनट।"],enter:["Begin the story","कथा शुरू करें"],quiet:["Without sound","बिना आवाज़"],
+intro:["Phase one: Ravana's boon. About three minutes.","पहला पड़ाव: रावण का वरदान। लगभग तीन मिनट।"],enter:["Begin the story","कथा शुरू करें"],quiet:["Without sound","बिना आवाज़"],
 sndon:["Mute","आवाज़ बंद करें"],sndoff:["Turn sound on","आवाज़ चालू करें"],playb:["Play","चलाएँ"],pauseb:["Pause","रोकें"],nextb:["Next","आगे"],
 boon0:["I am pleased with you, my child. Ask for the boon you wish.", "वत्स, मैं तुम्हारे तप से प्रसन्न हूँ। जो वर चाहो, माँग लो।"],boon0s:["Lord Brahma speaks to you. You are Ravana.", "ब्रह्मा जी आपसे कह रहे हैं। आप रावण हैं।"],
 never:["“Lord, let me never die.”", "“प्रभु, मुझे अमर कर दीजिए।”"],
@@ -13,7 +13,7 @@ sh0:["First, to Queen Kausalya.", "सबसे पहले, महारान
 shgo:["Wait for the spring","वसंत की प्रतीक्षा करें"],
 endh:["Is there someone you have stopped listening to?", "क्या कोई ऐसा है, जिसे आपने सुनना छोड़ दिया है?"],endp:["Ravana asked for protection from everyone he respected. His end came from the one he never thought worth naming.", "रावण ने उन सबसे रक्षा माँगी, जिन्हें वह बड़ा मानता था। उसका अंत उसी से हुआ, जिसे उसने गिना ही नहीं।"],
 enda:["<b>Today:</b> please ask someone you often overlook, “What am I not seeing?”", "<b>आज:</b> जिनकी बात आप अक्सर टाल देते हैं, उनसे प्यार से पूछिए, “मैं क्या नहीं देख पा रहा हूँ?”"],
-again:["Play again","फिर से खेलें"],next:["See what comes next","आगे क्या है"],maph:["Twelve phases","बारह पड़ाव"],mapp:["Phase one is ready to play. The rest are on the way.","पहला पड़ाव तैयार है। बाकी आ रहे हैं।"],play:["Playable","तैयार"],plan:["Soon","जल्द"],endh2:["You noticed what Ravana did not.", "आपने वह देख लिया, जो रावण नहीं देख पाया।"]};
+again:["Begin again","फिर से आरंभ करें"],next:["See what comes next","आगे क्या है"],maph:["Twelve phases","बारह पड़ाव"],mapp:["Phase one is ready. The rest are on the way.","पहला पड़ाव तैयार है। बाकी आ रहे हैं।"],play:["Ready","तैयार"],plan:["Soon","जल्द"],endh2:["You noticed what Ravana did not.", "आपने वह देख लिया, जो रावण नहीं देख पाया।"]};
 window.NAMES=[["Gods","देवता"],["Serpents","नाग"],["Great birds","गरुड़ आदि पक्षी"],["Yakshas","यक्ष"],["Daityas and Danavas","दैत्य और दानव"],["Rakshasas","राक्षस"]];
 window.QUEENS=[["Kausalya","कौसल्या",[["Rama","राम"]]],["Sumitra","सुमित्रा",[["Lakshmana","लक्ष्मण"],["Shatrughna","शत्रुघ्न"]]],["Kaikeyi","कैकेयी",[["Bharata","भरत"]]]];
 // beats: [start, end, class, english, hindi, sub-en, sub-hi]
@@ -33,15 +33,15 @@ window.BEATS=[
 [32, 33.5, "low", "On the ninth day of Chaitra, the streets filled with music and joy.", "चैत्र मास की नवमी को, नगर की गलियाँ संगीत और आनंद से भर उठीं।"],
 [34.2, 36.2, "big", "Rama", "राम", "Lord Vishnu came to us as a human child. The one form Ravana never thought to fear.", "भगवान विष्णु मनुष्य रूप में हमारे बीच आए। वही रूप, जिससे रावण ने कभी डरना नहीं सीखा।"]];
 window.PHASES=[
-["The loophole","एक चूक","Ravana's boon, and why Rama had to be human","रावण का वर, और राम को मनुष्य क्यों होना पड़ा"],
-["The boy and the bow","बालक और धनुष","Vishvamitra, Tataka, and Shiva's bow at Mithila","विश्वामित्र, ताटका, और मिथिला में शिव-धनुष"],
+["Ravana's boon","रावण का वरदान","Why Lord Vishnu came to us as Shri Rama","भगवान विष्णु श्री राम के रूप में क्यों आए"],
+["The prince and the bow","राजकुमार और धनुष","Sage Vishvamitra, and Lord Shiva's bow at Mithila","महर्षि विश्वामित्र, और मिथिला में शिव-धनुष"],
 ["Two promises","दो वचन","Manthara, Kaikeyi, and the night the crown was lost","मंथरा, कैकेयी, और वह रात जब मुकुट छिन गया"],
-["Into the forest","वन की ओर","The river, a father's death, and Bharata's sandals","नदी, पिता की मृत्यु, और भरत की पादुकाएँ"],
-["The golden deer","स्वर्ण मृग","Shurpanakha, Maricha, and the abduction","शूर्पणखा, मारीच, और सीता-हरण"],
-["Friends in exile","वनवास के मित्र","Jatayu, Shabari, Hanuman, and the hard case of Vali","जटायु, शबरी, हनुमान, और वाली का कठिन प्रश्न"],
-["The leap","छलाँग","Hanuman remembers his strength and finds Sita","हनुमान को अपना बल याद आता है, सीता मिलती हैं"],
+["Into the forest","वन की ओर","A father's grief, and Bharata's devotion","पिता का शोक, और भरत की भक्ति"],
+["The golden deer","स्वर्ण मृग","Maricha's disguise, and how Mata Sita was taken","मारीच का छल, और माता सीता का हरण"],
+["Friends in exile","वनवास के मित्र","Jatayu, Mata Shabari, Hanuman ji, and Vali's question","जटायु, माता शबरी, हनुमान जी, और वाली का प्रश्न"],
+["The leap","समुद्र लंघन","Hanuman ji remembers his strength and finds Mata Sita","हनुमान जी को अपना बल याद आता है, और माता सीता मिलती हैं"],
 ["The bridge","सेतु","Vibhishana's choice, the ocean, and Nala's bridge","विभीषण का निर्णय, समुद्र, और नल का सेतु"],
 ["The war of brothers","भाइयों का युद्ध","Kumbhakarna, Indrajit, and the mountain of herbs","कुंभकर्ण, इंद्रजित, और औषधियों का पर्वत"],
-["The last arrow","अंतिम बाण","Rama and Ravana, human against boon","राम और रावण, वर के सामने मनुष्य"],
-["The return","वापसी","Sita's fire, the flying chariot, and the lamps","सीता की अग्नि, पुष्पक, और दीप"],
-["What the city said","नगर ने क्या कहा","Sita's exile, Lava and Kusha, and the earth","सीता का निर्वासन, लव-कुश, और धरती"]];
+["The last arrow","अंतिम बाण","Shri Rama faces Ravana","श्री राम और रावण का युद्ध"],
+["The return","अयोध्या वापसी","Mata Sita's courage, the Pushpaka, and the lamps","माता सीता का साहस, पुष्पक, और दीप"],
+["What the city said","नगर ने क्या कहा","Mata Sita, Lava and Kusha","माता सीता, और लव-कुश"]];

@@ -12,11 +12,13 @@
   list-style: none;
   margin-top: 24px;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 14px;
 }
 
+/* Two wide cards, then three */
 .shelf li {
+  grid-column: span 2;
   position: relative;
   min-height: 330px;
   padding: 20px;
@@ -29,6 +31,10 @@
   box-shadow:
     inset 0 1px 0.5px rgba(255, 255, 255, 0.5),
     inset 0 0 0 0.5px rgba(255, 255, 255, 0.18);
+}
+
+.shelf li:nth-child(-n + 2) {
+  grid-column: span 3;
 }
 
 .shelf svg {
@@ -86,6 +92,10 @@
   background: linear-gradient(165deg, #b8371b, #5c140c);
 }
 
+.saffron {
+  background: linear-gradient(165deg, #cf5a08, #7a2a04);
+}
+
 .blue {
   background: linear-gradient(165deg, #1c6fb0, #0b2c5c);
 }
@@ -102,11 +112,24 @@
   .shelf ul {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .shelf li,
+  .shelf li:nth-child(-n + 2) {
+    grid-column: auto;
+  }
+
+  .shelf li:first-child {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (max-width: 520px) {
   .shelf ul {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .shelf li:first-child {
+    grid-column: auto;
   }
 
   .shelf li {

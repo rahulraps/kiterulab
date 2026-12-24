@@ -22,6 +22,19 @@ const STORIES: { name: string; hindi: string; note: string; tone: string; art: R
     ),
   },
   {
+    name: "Hanuman Chalisa",
+    hindi: "हनुमान चालीसा",
+    note: "The forty verses of Tulsidas, to hear and understand line by line.",
+    tone: styles.saffron,
+    art: (
+      <>
+        <circle cx="80" cy="40" r="25" />
+        <path d="M80 15c-12 14-12 36 0 50M80 15c12 14 12 36 0 50M57 31c14 7 32 7 46 0M57 49c14-7 32-7 46 0M80 15V7M75 7h10" />
+        <path d="M59 53l8 8M55 57l8 8-5 5-8-8zM52 65 20 97M58 71l-32 32M18 95l10 10-7 7-10-10z" />
+      </>
+    ),
+  },
+  {
     name: "Krishna",
     hindi: "कृष्ण",
     note: "The child of Vrindavan, his flute, and a mountain on one finger.",

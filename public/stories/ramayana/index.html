@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ramayana | Kiteru Lab Stories</title>
+<base href="/stories/ramayana/">
+<meta name="description" content="Play the opening of the Ramayana: Ravana's boon, and why Rama had to be born human. Narrated in English and Hindi.">
+<meta property="og:title" content="Ramayana | Kiteru Lab Stories">
+<meta property="og:description" content="A story you play. Narrated in English and Hindi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#fff;--dim:rgba(255,255,255,.74);--gold:#ffcf86;--b:max(18px,env(safe-area-inset-bottom));--spring:linear(0,.009,.035 2.1%,.141,.281 6.7%,.723 12.9%,.938 16.7%,1.017,1.077,1.121,1.149 24.3%,1.159,1.163,1.161,1.154 29.9%,1.129 32.8%,1.051 39.6%,1.017 43.1%,.991,.977 51%,.974 53.8%,.975 57.1%,.997 69.8%,1.003 76.9%,1.004 83.8%,1);--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:#070605;color:var(--ink);font:500 16px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,Mukta,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+:lang(hi) body,html:lang(hi) body{font-family:Mukta,-apple-system,sans-serif}
+body{overflow-x:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
+#tall{width:1px}
+#shade{position:fixed;inset:auto 0 0;height:44vh;pointer-events:none;background:linear-gradient(to top,rgba(4,3,2,.62),rgba(4,3,2,.26) 45%,transparent)}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+h2,p{margin:0}
+/* glass: a blurred lens, a bright rim, and a sheen that follows the pointer */
+.glass{position:relative;isolation:isolate;background:linear-gradient(180deg,rgba(255,255,255,.17),rgba(255,255,255,.06) 42%,rgba(255,255,255,.1)),rgba(26,20,16,.34);-webkit-backdrop-filter:blur(26px) saturate(190%) brightness(1.06);backdrop-filter:blur(26px) saturate(190%) brightness(1.06);box-shadow:inset 0 1px .5px rgba(255,255,255,.62),inset 0 -1px .5px rgba(255,255,255,.2),inset 0 0 0 .5px rgba(255,255,255,.26),inset 0 12px 24px -14px rgba(255,255,255,.34),0 18px 50px -12px rgba(0,0,0,.55),0 2px 8px rgba(0,0,0,.22)}
+.glass::before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;pointer-events:none;background:radial-gradient(220px 130px at var(--gx,20%) var(--gy,-20%),rgba(255,255,255,.3),transparent 70%);transition:opacity .4s}
+#top{position:fixed;z-index:3;top:max(16px,env(safe-area-inset-top));left:18px;right:18px;display:flex;justify-content:space-between;align-items:center;gap:10px;pointer-events:none;transition:opacity .6s}
+#top>*{pointer-events:auto}
+#brand{display:flex;align-items:center;gap:10px;height:44px;padding:0 17px 0 9px;border-radius:22px;font-size:15px;color:#fff;text-decoration:none;white-space:nowrap}
+#brand b{font-weight:600}#brand span{color:var(--dim)}
+#brand svg{width:27px;height:27px;flex:none}
+#tools{display:flex;align-items:center;gap:2px;height:44px;padding:0 4px;border-radius:22px}
+.ic{width:40px;height:36px;border-radius:18px;display:grid;place-items:center;transition:background .25s,transform .5s var(--spring)}.ic:hover{background:rgba(255,255,255,.16)}.ic:active,.go:active,.nm:active,.q:active{transform:scale(.94)}
+.ic svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#lang{position:relative;display:grid;grid-template-columns:1fr 1fr;width:96px;height:36px;border-radius:18px;background:rgba(0,0,0,.24);font-size:14px;align-items:center}
+#lang i{position:absolute;inset:3px 50% 3px 3px;border-radius:15px;background:rgba(255,255,255,.92);box-shadow:0 2px 8px rgba(0,0,0,.3);transition:transform .6s var(--spring)}
+#lang span{position:relative;transition:color .3s;color:#fff}#lang[aria-checked=false] span:nth-of-type(1),#lang[aria-checked=true] span:nth-of-type(2){color:#1b1410}#lang[aria-checked=true] i{transform:translateX(100%)}
+/* caption dock */
+#dock{position:fixed;z-index:2;left:50%;bottom:var(--b);translate:-50% 0;display:flex;align-items:center;gap:4px;padding:8px;border-radius:36px;max-width:calc(100vw - 24px);transition:translate .75s var(--ease),opacity .45s}
+#dock.away{translate:-50% 170%;opacity:0;pointer-events:none}
+.rb{flex:none;width:52px;height:52px;border-radius:26px;display:grid;place-items:center;position:relative;transition:background .25s,transform .5s var(--spring)}.rb:hover{background:rgba(255,255,255,.14)}.rb:active{transform:scale(.9)}
+.rb svg{width:22px;height:22px;fill:currentColor}.rb .rg{position:absolute;inset:3px;width:46px;height:46px;fill:none;stroke-width:2.4;transform:rotate(-90deg)}
+#nx svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#cap{display:grid;align-items:center;width:var(--w,0px);min-height:52px;overflow:hidden;transition:width .8s var(--ease),height .6s var(--ease)}
+#cap>p{width:var(--w);padding:7px 12px;text-align:center;font-size:clamp(17px,1.55vw,20px);line-height:1.38;text-wrap:balance;letter-spacing:-.011em}
+html:lang(hi) #cap>p{letter-spacing:0;font-size:clamp(18px,1.65vw,21px)}
+#cap.big b{display:block;font-weight:600;font-size:clamp(30px,3.6vw,46px);line-height:1.08;letter-spacing:-.03em;margin-bottom:3px}html:lang(hi) #cap.big b{letter-spacing:0;line-height:1.25}
+#cap.big .sm{font-size:16px;color:var(--dim)}
+#cap w{display:inline-block;white-space:pre;opacity:.56;transition:opacity .35s}
+#cap w.on{opacity:1}
+#cap w{animation:wi .7s var(--ease) backwards;animation-delay:calc(var(--i)*18ms)}
+@keyframes wi{from{filter:blur(8px);transform:translateY(9px);opacity:0}}
+#cap .yr{font-weight:600;font-size:24px;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+/* sheets rise from the bottom and leave the picture clear */
+.sheet{position:fixed;z-index:2;left:50%;bottom:var(--b);translate:-50% calc(100% + 60px);width:min(720px,calc(100vw - 24px));padding:20px 22px 18px;border-radius:34px;opacity:0;visibility:hidden;transition:translate .85s var(--ease),opacity .5s,visibility .85s}
+.sheet.on{translate:-50% 0;opacity:1;visibility:visible}
+.sheet h2{font-size:clamp(20px,2vw,24px);line-height:1.22;font-weight:600;letter-spacing:-.02em;text-wrap:balance;text-align:center}html:lang(hi) .sheet h2{letter-spacing:0;line-height:1.35}
+.sheet .sub{margin-top:4px;color:var(--dim);font-size:15.5px;text-align:center;min-height:1.45em;text-wrap:balance}
+.sheet .sub.said{color:var(--gold);animation:wi .6s var(--ease)}
+.names{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px}
+.nm{position:relative;min-height:44px;padding:0 18px;border-radius:22px;background:rgba(255,255,255,.13);box-shadow:inset 0 .5px 0 rgba(255,255,255,.5),inset 0 0 0 .5px rgba(255,255,255,.16);transition:background .4s,color .3s,box-shadow .5s,transform .6s var(--spring)}.nm:hover{background:rgba(255,255,255,.22)}
+.nm[aria-pressed=true]{color:#2b1703;background:linear-gradient(180deg,#ffe6bb,#ffb95c);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 0 30px -4px #ffae48;transform:scale(1.03)}
+.row{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:14px;min-height:46px;flex-wrap:wrap}
+.go{min-height:46px;padding:0 24px;border-radius:23px;font-weight:600;color:#17110c;background:linear-gradient(180deg,#fff,#ece7e1);box-shadow:inset 0 1px 0 #fff,0 8px 24px -8px rgba(0,0,0,.6);transition:transform .6s var(--spring),opacity .4s}
+.go.wait{display:none}.go.pop{animation:pop .8s var(--spring)}@keyframes pop{from{transform:scale(.6);opacity:0}}
+.quiet{min-height:46px;padding:0 20px;border-radius:23px;color:#fff;background:rgba(255,255,255,.12);box-shadow:inset 0 .5px 0 rgba(255,255,255,.45)}.quiet:hover{background:rgba(255,255,255,.2)}
+.row:not(:has(.go:not(.wait),.quiet,#human:not([style*="none"]))){display:none}
+#human{min-height:44px;padding:0 14px;color:rgba(255,255,255,.66);border-radius:22px;transition:color .3s}#human:hover{color:#fff}
+#bar{display:grid;grid-template-columns:4fr 2fr 1fr 1fr;gap:4px;height:12px;margin:16px 4px 0}#bar i{border-radius:6px;background:linear-gradient(180deg,#ffe9c4,#ffbd66);box-shadow:0 0 16px -2px #ffb75a;transition:background .7s,box-shadow .7s}#bar i.gone{background:rgba(255,255,255,.16);box-shadow:none}
+.queens{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.q{min-height:82px;padding:10px 8px;border-radius:22px;background:rgba(255,255,255,.1);box-shadow:inset 0 .5px 0 rgba(255,255,255,.4),inset 0 0 0 .5px rgba(255,255,255,.12);display:flex;flex-direction:column;align-items:center;justify-content:center;transition:background .4s,transform .6s var(--spring),box-shadow .4s}
+.q b{font-weight:600;font-size:17px}.q span{font-size:14px;color:var(--dim);line-height:1.3}.q em{font-style:normal;color:var(--gold);font-size:15px;line-height:1.3}
+.q:disabled{cursor:default}.q.next{background:rgba(255,255,255,.24);box-shadow:inset 0 1px 0 rgba(255,255,255,.8),inset 0 0 0 1px rgba(255,207,134,.75),0 0 28px -8px #ffc477}.q.next:hover{transform:translateY(-2px)}
+#end p{margin-top:8px;text-align:center;color:rgba(255,255,255,.86);text-wrap:pretty}#end .act{margin-top:12px;padding:11px 16px;border-radius:18px;background:rgba(255,207,134,.15);color:#fff}#end .act b{color:var(--gold);font-weight:600}
+#map{width:min(1080px,calc(100vw - 24px));z-index:5;padding:18px 0 18px}
+#map header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:0 14px 0 24px}#map h2{text-align:left}#map header p{color:var(--dim);font-size:15px}
+#phases{list-style:none;margin:14px 0 0;padding:4px 22px 6px;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:22px;scrollbar-width:none}
+#phases li{flex:none;width:212px;height:206px;scroll-snap-align:start;border-radius:24px;padding:15px 16px;display:flex;flex-direction:column;background:rgba(255,255,255,.09);box-shadow:inset 0 .5px 0 rgba(255,255,255,.4);overflow:hidden;position:relative}
+#phases li:first-child{background:linear-gradient(to top,rgba(10,6,3,.86),rgba(10,6,3,.1) 75%),url(img/flat_lanka.jpg) center/cover}
+#phases i{font-style:normal;font-weight:600;font-size:15px;color:var(--dim)}#phases li:first-child i{color:#fff}#phases b{margin-top:auto;font-weight:600;font-size:18px;line-height:1.22}#phases span{font-size:14px;line-height:1.35;color:var(--dim);margin-top:3px}
+#phases em{position:absolute;top:12px;right:12px;font-style:normal;font-size:13px;padding:2px 10px;border-radius:11px;background:rgba(0,0,0,.28);color:var(--dim)}#phases li:first-child em{background:#fff;color:#17110c;font-weight:600}
+#scrim{position:fixed;inset:0;z-index:4;background:rgba(0,0,0,.34);opacity:0;visibility:hidden;transition:.5s}#scrim.on{opacity:1;visibility:visible}
+/* opening */
+#load{position:fixed;inset:0;z-index:6;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding:24px 20px calc(var(--b) + 14px);background:#070605;transition:background 1.8s,opacity .9s,visibility .9s}
+#load.rdy{background:linear-gradient(to top,rgba(5,4,3,.82),rgba(5,4,3,.12) 55%,transparent)}#load.off{opacity:0;visibility:hidden}
+#load small{font-size:16px;color:rgba(255,255,255,.86);font-weight:500}
+#load h1{margin:0;font-weight:650;font-size:clamp(54px,9.4vw,128px);line-height:1;letter-spacing:-.045em;background:linear-gradient(180deg,#fff 30%,#ffd9a0);-webkit-background-clip:text;background-clip:text;color:transparent;padding:.04em .06em .12em}html:lang(hi) #load h1{letter-spacing:0;line-height:1.2}
+#load p{color:var(--dim);margin-bottom:18px}
+#pb{width:180px;height:5px;border-radius:3px;background:rgba(255,255,255,.16);overflow:hidden;margin:8px 0 26px}#pb i{display:block;height:100%;width:0;border-radius:3px;background:#fff;transition:width .3s}
+#start{display:none;gap:10px;flex-wrap:wrap;justify-content:center}#load.rdy #start{display:flex;animation:wi 1s var(--ease)}#load.rdy #pb{display:none}
+@media(max-width:640px){#brand .k{display:none}#brand{padding-right:15px}.sheet{padding:18px 14px 14px;border-radius:30px}.nm{padding:0 14px}.names{gap:7px}#top{left:12px;right:12px}#lang{width:88px}#cap>p{padding:6px 6px}.rb{width:46px;height:46px}.rb .rg{width:40px;height:40px}#phases li{width:190px}#map{padding-top:14px}}
+@media(max-height:560px){.sheet{padding:12px 18px 10px;width:min(860px,calc(100vw - 24px))}.names,.row,.queens,#bar{margin-top:8px}.q{min-height:60px;padding:4px}#phases li{height:150px}#load h1{font-size:54px}#end p{margin-top:4px;font-size:15px}#end .act{margin-top:6px;padding:7px 14px}}
+@media(prefers-reduced-transparency:reduce){.glass{background:#241d18;-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01s!important}}
+</style>
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+<div id="tall"></div><div id="shade"></div>
+<div id="top">
+  <a id="brand" class="glass" href="#"><svg viewBox="0 0 30 30" fill="none" aria-hidden="true"><rect x="1" y="1" width="28" height="28" rx="8" fill="#F97316"/><path d="M10 15L15 10L20 15L15 20Z" fill="#fff" opacity=".92"/></svg><b class="k">Kiteru Lab Stories</b><span data-t="mark"></span></a>
+  <div id="tools" class="glass"><button class="ic" id="snd"></button><button id="lang" role="switch" aria-label="हिन्दी"><i></i><span lang="en">EN</span><span lang="hi">हिं</span></button><button class="ic" id="mapb"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg></button></div>
+</div>
+<div id="dock" class="glass away">
+  <button class="rb" id="play"><svg class="rg" viewBox="0 0 46 46"><circle cx="23" cy="23" r="21" stroke="rgba(255,255,255,.2)"/><circle id="arc" cx="23" cy="23" r="21" stroke="#ffcf86" stroke-linecap="round" pathLength="100" stroke-dasharray="0 100"/></svg><svg viewBox="0 0 24 24"><path id="pp"/></svg></button>
+  <div id="cap" aria-live="polite"></div>
+  <button class="rb" id="nx"><svg viewBox="0 0 24 24"><path d="M9 5.5 15.5 12 9 18.5"/></svg></button>
+</div>
+<section class="sheet glass" id="boon"><h2 id="boonq"></h2><p class="sub" id="boons" aria-live="polite"></p><div class="names" id="names"></div><div class="row"><button id="human"></button><button class="go" id="boongo"></button></div></section>
+<section class="sheet glass" id="share"><h2 id="shq"></h2><p class="sub" id="shr" aria-live="polite"></p><div id="bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="queens" id="queens"></div><div class="row" id="shrow"><button class="go" id="shgo"></button></div></section>
+<section class="sheet glass" id="end"><h2 id="endh"></h2><p data-t="endp"></p><p class="act" data-h="enda"></p><div class="row"><button class="go" id="again" data-t="again"></button><button class="quiet" id="endmap" data-t="next"></button></div></section>
+<div id="scrim"></div>
+<section class="sheet glass" id="map" role="dialog" aria-modal="true" aria-labelledby="mh"><header><div><h2 id="mh" data-t="maph"></h2><p data-t="mapp"></p></div><button class="ic" id="close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header><ol id="phases" tabindex="0"></ol></section>
+<div id="load"><small>Kiteru Lab Stories</small><h1 data-t="title"></h1><p data-t="intro"></p><div id="pb"><i></i></div><div id="start"><button class="go" id="ent" data-t="enter"></button><button class="quiet" id="entq" data-t="quiet"></button></div></div>
+<script>window.STORIES_HOME="/stories"</script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

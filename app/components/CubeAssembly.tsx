@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import Link from "next/link";
 
 export default function CubeAssembly() {
     const assemblyRef = useRef<HTMLDivElement>(null);
@@ -174,10 +175,12 @@ export default function CubeAssembly() {
                 </div>
 
                 {/* Announcement pill */}
-                <div className="pill" data-animate="2" ref={pillRef}>
-                    <span className="pill-dot"></span>
-                    <span>We&apos;re building something extraordinary</span>
-                </div>
+                <Link href="/stories" className="pill-link" data-animate="2">
+                    <div className="pill" ref={pillRef}>
+                        <span className="pill-dot"></span>
+                        <span>New: Kiteru Lab Stories. Play the Ramayana</span>
+                    </div>
+                </Link>
 
                 {/* 3x3x3 Cube Assembly */}
                 <div className="cube-stage" id="cubeStage" data-animate="3" ref={stageRef}>

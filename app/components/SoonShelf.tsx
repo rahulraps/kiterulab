@@ -8,7 +8,7 @@ const STORIES: { name: string; hindi: string; note: string; tone: string; art: R
   {
     name: "Mahabharata",
     hindi: "महाभारत",
-    note: "Two families, one throne, and a war nobody could win.",
+    note: "Dharma in the hardest hour, and Shri Krishna's words to Arjuna.",
     tone: styles.red,
     art: (
       <>
@@ -22,9 +22,9 @@ const STORIES: { name: string; hindi: string; note: string; tone: string; art: R
     ),
   },
   {
-    name: "Hanuman Chalisa",
-    hindi: "हनुमान चालीसा",
-    note: "The forty verses of Tulsidas, to hear and understand line by line.",
+    name: "Shri Hanuman Chalisa",
+    hindi: "श्री हनुमान चालीसा",
+    note: "The forty verses of Goswami Tulsidas, to hear and understand line by line.",
     tone: styles.saffron,
     art: (
       <>
@@ -35,9 +35,9 @@ const STORIES: { name: string; hindi: string; note: string; tone: string; art: R
     ),
   },
   {
-    name: "Krishna",
-    hindi: "कृष्ण",
-    note: "The child of Vrindavan, his flute, and a mountain on one finger.",
+    name: "Shri Krishna",
+    hindi: "श्री कृष्ण",
+    note: "His childhood in Vrindavan, his flute, and Govardhan.",
     tone: styles.blue,
     art: (
       <>
@@ -52,7 +52,7 @@ const STORIES: { name: string; hindi: string; note: string; tone: string; art: R
   {
     name: "Panchatantra",
     hindi: "पंचतंत्र",
-    note: "Clever crows, foolish lions, and how to choose a friend.",
+    note: "Vishnu Sharma's wise tales about friendship and good sense.",
     tone: styles.green,
     art: (
       <>
@@ -65,7 +65,7 @@ const STORIES: { name: string; hindi: string; note: string; tone: string; art: R
   {
     name: "Vikram and Betaal",
     hindi: "विक्रम और बेताल",
-    note: "A king, a spirit in a tree, and a riddle every night.",
+    note: "King Vikramaditya, and a question of justice every night.",
     tone: styles.violet,
     art: (
       <>

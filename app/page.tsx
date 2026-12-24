@@ -25,15 +25,15 @@ export default function Home() {
       <main>
         <section className={styles.hero}>
           <div>
-            <h1>Old stories you can step inside.</h1>
+            <h1>Step inside the stories we grew up with.</h1>
             <p>
-              Watch, listen and choose for yourself, in English or Hindi. Every story leaves you
-              with one small thing to use in your own day.
+              Told with care, in English and Hindi. Listen, take part, and carry one small lesson
+              into your own day.
             </p>
             <div className={styles.actions}>
               {/* The Ramayana is a static page, so it needs a full page load. */}
               <a href={PLAY} className={styles.primary}>
-                Play the Ramayana
+                Begin the Ramayana
               </a>
               <Link href="/stories" className={styles.secondary}>
                 See all stories
@@ -48,7 +48,7 @@ export default function Home() {
         <div className={styles.feature}>
           <a href={PLAY} className={styles.ramayana}>
             <h2>Ramayana</h2>
-            <p>Phase one is ready. Sit in Ravana&apos;s place, ask for your boon, and find the one name he forgot.</p>
+            <p>Ravana asks Lord Brahma for a boon, and Lord Vishnu comes to Ayodhya as Shri Rama.</p>
             <span className={styles.play}>Begin the story</span>
           </a>
         </div>

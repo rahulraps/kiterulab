@@ -1,0 +1,1966 @@
+[
+ {
+  "n": 1,
+  "title": [
+   "Ravana's boon",
+   "रावण का वरदान"
+  ],
+  "note": [
+   "Why Lord Vishnu came to us as Shri Rama",
+   "भगवान विष्णु श्री राम के रूप में क्यों आए"
+  ],
+  "blocks": [
+   {
+    "p": [
+     "Long before Lord Rama was born, there was one who wished never to die.",
+     "श्री राम के जन्म से बहुत पहले, एक ऐसा तपस्वी था, जो कभी मरना नहीं चाहता था।"
+    ]
+   },
+   {
+    "p": [
+     "He sat before the sacred fire, and for ten thousand years he took no food.",
+     "वह पवित्र अग्नि के सामने बैठा, और दस हज़ार वर्षों तक निराहार तप करता रहा।"
+    ]
+   },
+   {
+    "p": [
+     "At the end of every thousand years, he offered one of his own heads to the fire.",
+     "हर हज़ार वर्ष पूरे होने पर, उसने अपना एक शीश अग्नि को अर्पित कर दिया।"
+    ]
+   },
+   {
+    "p": [
+     "Nine heads were gone. He was ready to offer the last.",
+     "नौ शीश अर्पित हो चुके थे। अब वह अंतिम शीश भी देने को तैयार था।"
+    ]
+   },
+   {
+    "ask": [
+     "I am pleased with you, my child. Ask for the boon you wish.",
+     "वत्स, मैं तुम्हारे तप से प्रसन्न हूँ। जो वर चाहो, माँग लो।"
+    ],
+    "you": [
+     "Lord Brahma speaks to you. You are Ravana.",
+     "ब्रह्मा जी आपसे कह रहे हैं। आप रावण हैं।"
+    ],
+    "opts": [
+     [
+      [
+       "“Lord, let me never die.”",
+       "“प्रभु, मुझे अमर कर दीजिए।”"
+      ],
+      [
+       "That I cannot give to anyone, my child. Please ask for something else.",
+       "अमरता मैं किसी को नहीं दे सकता, वत्स। कोई और वर माँगो।"
+      ]
+     ],
+     [
+      [
+       "And humans?",
+       "और मनुष्य?"
+      ],
+      [
+       "“Of humans I have no worry, Lord. To me, they are no more than straw.”",
+       "“मनुष्यों की मुझे कोई चिंता नहीं, प्रभु। मेरे लिए वे तिनके के समान हैं।”"
+      ]
+     ]
+    ]
+   },
+   {
+    "p": [
+     "He asked to be safe from gods, serpents, great birds, Yakshas, Daityas and Danavas and Rakshasas. “So be it. And the heads you offered, I return to you.”",
+     "उसने देवता, नाग, गरुड़ आदि पक्षी, यक्ष, दैत्य और दानव और राक्षस, इन सबसे रक्षा माँगी। “तथास्तु। और जो शीश तुमने अर्पित किए, वे भी तुम्हें लौटाता हूँ।”"
+    ]
+   },
+   {
+    "p": [
+     "This golden city belonged to his elder brother, Kubera. Ravana made it his own.",
+     "सोने की यह नगरी उसके बड़े भाई कुबेर की थी। रावण ने उसे अपना बना लिया।"
+    ]
+   },
+   {
+    "p": [
+     "The sun would not burn over him. The wind was afraid to touch him. Even the ocean grew still when he came near.",
+     "सूर्य उसके ऊपर तपता नहीं था। वायु उसे छूने से डरती थी। उसे देखकर समुद्र भी शांत हो जाता था।"
+    ]
+   },
+   {
+    "p": [
+     "The gods went to Lord Brahma. “Lord, your boon has made him fearless. Please, show us a way.”",
+     "देवता ब्रह्मा जी के पास गए। “हे प्रभु, आपके वर ने उसे निर्भय कर दिया है। कृपा करके कोई उपाय बताइए।”"
+    ]
+   },
+   {
+    "p": [
+     "“He never asked to be safe from humans. He did not think them worth naming.”",
+     "“मनुष्यों से रक्षा उसने माँगी ही नहीं। उसने उन्हें गिनने योग्य भी नहीं समझा।”"
+    ]
+   },
+   {
+    "p": [
+     "In Ayodhya lived King Dasharatha. His people loved him dearly. He had everything, except the joy of a child.",
+     "अयोध्या में महाराज दशरथ थे। प्रजा उनसे बहुत प्रेम करती थी। उनके पास सब कुछ था, बस संतान का सुख नहीं था।"
+    ]
+   },
+   {
+    "p": [
+     "With folded hands, he lit the sacred fire and prayed for a son.",
+     "उन्होंने हाथ जोड़कर यज्ञ की अग्नि जलाई, और पुत्र के लिए प्रार्थना की।"
+    ]
+   },
+   {
+    "p": [
+     "A radiant being rose from the flames. “O King, Prajapati has sent me. Please accept this divine payasa.”",
+     "अग्नि से एक तेजस्वी पुरुष प्रकट हुए। “हे राजन, मुझे प्रजापति ने भेजा है। यह दिव्य पायस स्वीकार कीजिए।”"
+    ]
+   },
+   {
+    "ask": [
+     "Please share the payasa among the three queens, as the King did.",
+     "जैसे महाराज ने बाँटा था, वैसे ही यह पायस तीनों रानियों को दीजिए।"
+    ],
+    "you": [
+     "You are King Dasharatha.",
+     "आप महाराज दशरथ हैं।"
+    ],
+    "opts": [
+     [
+      [
+       "Queen Kausalya",
+       "महारानी कौसल्या"
+      ],
+      [
+       "“Kausalya, please take this. It will bless you with a son.”",
+       "“कौसल्या, यह पायस ग्रहण करो। इससे तुम्हें पुत्र प्राप्त होगा।”"
+      ]
+     ],
+     [
+      [
+       "Queen Sumitra",
+       "रानी सुमित्रा"
+      ],
+      [
+       "And so Queen Sumitra became the mother of two sons.",
+       "इसीलिए रानी सुमित्रा दो पुत्रों की माता बनीं।"
+      ]
+     ],
+     [
+      [
+       "Queen Kaikeyi",
+       "रानी कैकेयी"
+      ],
+      [
+       "An eighth for Queen Kaikeyi. The King thought for a moment, and turned to Sumitra once more.",
+       "आठवाँ भाग रानी कैकेयी को। महाराज ने एक पल सोचा, और फिर से सुमित्रा की ओर मुड़े।"
+      ]
+     ]
+    ]
+   },
+   {
+    "p": [
+     "Twelve months passed, and spring came to Ayodhya.",
+     "बारह महीने बीते, और अयोध्या में वसंत आया।"
+    ]
+   },
+   {
+    "p": [
+     "On the ninth day of Chaitra, the streets filled with music and joy.",
+     "चैत्र मास की नवमी को, नगर की गलियाँ संगीत और आनंद से भर उठीं।"
+    ]
+   },
+   {
+    "p": [
+     "Lord Vishnu came to us as a human child. The one form Ravana never thought to fear.",
+     "भगवान विष्णु मनुष्य रूप में हमारे बीच आए। वही रूप, जिससे रावण ने कभी डरना नहीं सीखा।"
+    ]
+   }
+  ],
+  "q": [
+   "Is there someone you have stopped listening to?",
+   "क्या कोई ऐसा है, जिसे आपने सुनना छोड़ दिया है?"
+  ],
+  "p": [
+   "Ravana asked for protection from everyone he respected. His end came from the one he never thought worth naming.",
+   "रावण ने उन सबसे रक्षा माँगी, जिन्हें वह बड़ा मानता था। उसका अंत उसी से हुआ, जिसे उसने गिना ही नहीं।"
+  ],
+  "a": [
+   "Please ask someone you often overlook, “What am I not seeing?”",
+   "जिनकी बात आप अक्सर टाल देते हैं, उनसे प्यार से पूछिए, “मैं क्या नहीं देख पा रहा हूँ?”"
+  ]
+ },
+ {
+  "n": 2,
+  "title": [
+   "The prince and the bow",
+   "राजकुमार और धनुष"
+  ],
+  "note": [
+   "Sage Vishvamitra, and Lord Shiva's bow at Mithila",
+   "महर्षि विश्वामित्र, और मिथिला में शिव-धनुष"
+  ],
+  "blocks": [
+   {
+    "p": [
+     "The years went by. Shri Rama was not yet sixteen when Sage Vishvamitra came to Ayodhya.",
+     "समय बीतता गया। श्री राम अभी सोलह वर्ष के भी नहीं हुए थे, जब महर्षि विश्वामित्र अयोध्या पधारे।"
+    ]
+   },
+   {
+    "by": [
+     "Sage Vishvamitra",
+     "महर्षि विश्वामित्र"
+    ],
+    "p": [
+     "“O King, rakshasas are disturbing my yajna. Please give me your son Rama, for ten nights.”",
+     "“राजन, राक्षस मेरे यज्ञ में विघ्न डाल रहे हैं। कृपया दस रातों के लिए अपने पुत्र राम को मुझे सौंप दीजिए।”"
+    ]
+   },
+   {
+    "p": [
+     "The King's heart trembled.",
+     "महाराज का हृदय काँप उठा।"
+    ]
+   },
+   {
+    "by": [
+     "King Dasharatha",
+     "महाराज दशरथ"
+    ],
+    "p": [
+     "“He is still a child, revered sage. Take my army. Take me. Please, not Rama.”",
+     "“वह तो अभी बालक है, मुनिवर। मेरी सेना ले जाइए। मुझे ले चलिए। पर राम को नहीं।”"
+    ]
+   },
+   {
+    "ask": [
+     "What will you say to the sage?",
+     "आप महर्षि से क्या कहेंगे?"
+    ],
+    "you": [
+     "You are King Dasharatha.",
+     "आप महाराज दशरथ हैं।"
+    ],
+    "opts": [
+     [
+      [
+       "Please take my army instead",
+       "मेरी सेना ले जाइए"
+      ],
+      [
+       "“No army can do this, O King. Rama can.”",
+       "“यह सेना का काम नहीं है, राजन। यह राम ही कर सकते हैं।”"
+      ]
+     ],
+     [
+      [
+       "Rama may go with you",
+       "राम आपके साथ जाएँगे"
+      ],
+      [
+       "“Rama, my child, please go with the sage. He will care for you as I do.”",
+       "“राम, मेरे पुत्र, महर्षि के साथ जाओ। वे मेरी ही तरह तुम्हारा ध्यान रखेंगे।”"
+      ]
+     ]
+    ]
+   },
+   {
+    "p": [
+     "Shri Rama and Lakshmana followed the sage into a forest where no bird sang.",
+     "श्री राम और लक्ष्मण महर्षि के पीछे-पीछे एक ऐसे वन में पहुँचे, जहाँ कोई पक्षी नहीं गाता था।"
+    ]
+   },
+   {
+    "by": [
+     "Sage Vishvamitra",
+     "महर्षि विश्वामित्र"
+    ],
+    "p": [
+     "“This land was once full of people. Tataka has emptied it. Rama, please protect those who live here.”",
+     "“यह प्रदेश कभी लोगों से भरा था। ताटका ने इसे उजाड़ दिया। राम, यहाँ रहने वालों की रक्षा करो।”"
+    ]
+   },
+   {
+    "p": [
+     "He did not wish to raise his bow against a woman. But when stones rained down on the sage, he protected him.",
+     "वे एक स्त्री पर बाण नहीं चलाना चाहते थे। पर जब महर्षि पर पत्थर बरसने लगे, तब उन्होंने उनकी रक्षा की।"
+    ]
+   },
+   {
+    "p": [
+     "The forest breathed again. The sage was so pleased that he gave Shri Rama the divine weapons.",
+     "वन फिर से जी उठा। महर्षि इतने प्रसन्न हुए कि उन्होंने श्री राम को दिव्य अस्त्र प्रदान किए।"
+    ]
+   },
+   {
+    "p": [
+     "In Mithila, King Janaka had a daughter, Mata Sita. He had found her in the earth, while ploughing the sacred field.",
+     "मिथिला में राजा जनक की पुत्री थीं, माता सीता। यज्ञभूमि में हल चलाते समय, वे उन्हें धरती से मिली थीं।"
+    ]
+   },
+   {
+    "p": [
+     "Five thousand strong men pulled in Lord Shiva's bow.",
+     "पाँच हज़ार बलवान लोग शिव जी का धनुष खींचकर लाए।"
+    ]
+   },
+   {
+    "by": [
+     "King Janaka",
+     "राजा जनक"
+    ],
+    "p": [
+     "“Many kings have come. Not one could lift it.”",
+     "“बहुत से राजा आए। कोई इसे उठा तक नहीं सका।”"
+    ]
+   },
+   {
+    "by": [
+     "Sage Vishvamitra",
+     "महर्षि विश्वामित्र"
+    ],
+    "p": [
+     "“Rama, my child, please look at the bow.”",
+     "“राम, वत्स, इस धनुष को देखो।”"
+    ]
+   },
+   {
+    "p": [
+     "He strung it with ease. And as he drew it, the bow broke with a sound like thunder.",
+     "उन्होंने सहज ही प्रत्यंचा चढ़ा दी। और जैसे ही उसे खींचा, धनुष मेघ की गर्जना के साथ टूट गया।"
+    ]
+   },
+   {
+    "by": [
+     "King Janaka",
+     "राजा जनक"
+    ],
+    "p": [
+     "“My daughter is dearer to me than life. Rama, I give her hand to you.”",
+     "“मेरी पुत्री मुझे प्राणों से भी प्रिय है। राम, मैं उसका हाथ आपको सौंपता हूँ।”"
+    ]
+   },
+   {
+    "p": [
+     "They were married, and all of Ayodhya came out with flowers to welcome them.",
+     "उनका विवाह हुआ, और सारी अयोध्या फूल लेकर उनके स्वागत में उमड़ आई।"
+    ]
+   }
+  ],
+  "q": [
+   "Who believed in you before you were ready?",
+   "आपके तैयार होने से पहले, किसने आप पर भरोसा किया था?"
+  ],
+  "p": [
+   "A father saw only a child. The sage saw who that child could become.",
+   "पिता को केवल एक बालक दिखा। महर्षि ने देखा कि वह बालक क्या बन सकता है।"
+  ],
+  "a": [
+   "Please trust someone younger with one real responsibility.",
+   "अपने से छोटे किसी व्यक्ति को एक सच्ची ज़िम्मेदारी सौंपिए।"
+  ]
+ },
+ {
+  "n": 3,
+  "title": [
+   "Two promises",
+   "दो वचन"
+  ],
+  "note": [
+   "Manthara, Kaikeyi, and the night the crown was lost",
+   "मंथरा, कैकेयी, और वह रात जब मुकुट छिन गया"
+  ],
+  "blocks": [
+   {
+    "p": [
+     "King Dasharatha was growing old. He decided that Shri Rama would be king, and the whole city lit its lamps.",
+     "महाराज दशरथ वृद्ध हो रहे थे। उन्होंने निश्चय किया कि अब राम राजा बनेंगे, और सारे नगर ने दीप जलाए।"
+    ]
+   },
+   {
+    "p": [
+     "Queen Kaikeyi was overjoyed.",
+     "रानी कैकेयी आनंद से भर उठीं।"
+    ]
+   },
+   {
+    "by": [
+     "Queen Kaikeyi",
+     "रानी कैकेयी"
+    ],
+    "p": [
+     "“To me, there is no difference between Rama and Bharata.”",
+     "“मेरे लिए राम और भरत में कोई अंतर नहीं है।”"
+    ]
+   },
+   {
+    "p": [
+     "But Manthara, who had served her since childhood, did not smile.",
+     "पर मंथरा, जो बचपन से उनकी सेवा में थी, मुस्कुराई नहीं।"
+    ]
+   },
+   {
+    "ask": [
+     "Manthara is speaking to you.",
+     "मंथरा आपसे कुछ कह रही है।"
+    ],
+    "you": [
+     "You are Kaikeyi. You may stop listening at any time.",
+     "आप कैकेयी हैं। आप किसी भी समय सुनना बंद कर सकती हैं।"
+    ],
+    "opts": [
+     [
+      [
+       "First, Manthara says",
+       "पहले मंथरा कहती है"
+      ],
+      [
+       "“My queen, please wake up. Sorrow is coming to your door.”",
+       "“महारानी, जागिए। दुख आपके द्वार पर खड़ा है।”"
+      ]
+     ],
+     [
+      [
+       "Then she says",
+       "फिर कहती है"
+      ],
+      [
+       "“When Rama is king, Kausalya will be the king's mother. And what will you be?”",
+       "“राम राजा बनेंगे, तो कौसल्या राजमाता होंगी। और आप? आप क्या होंगी?”"
+      ]
+     ],
+     [
+      [
+       "She goes on",
+       "वह आगे कहती है"
+      ],
+      [
+       "“Bharata is far away. Did no one think of calling him home?”",
+       "“भरत इतनी दूर हैं। क्या किसी ने उन्हें बुलाने की बात भी सोची?”"
+      ]
+     ],
+     [
+      [
+       "At last she says",
+       "अंत में कहती है"
+      ],
+      [
+       "“Long ago, the King gave you two boons. Please ask for them tonight.”",
+       "“बहुत पहले महाराज ने आपको दो वर दिए थे। उन्हें आज ही माँग लीजिए।”"
+      ]
+     ],
+     [
+      [
+       "That is enough, Manthara",
+       "बस, मंथरा"
+      ],
+      [
+       "You stopped. That night, Kaikeyi could not.",
+       "आप रुक गए। उस रात, कैकेयी नहीं रुक पाईं।"
+      ]
+     ]
+    ]
+   },
+   {
+    "p": [
+     "She lay down on the bare floor. The King found her there.",
+     "वे नंगी भूमि पर लेट गईं। महाराज ने उन्हें वहीं पाया।"
+    ]
+   },
+   {
+    "by": [
+     "King Dasharatha",
+     "महाराज दशरथ"
+    ],
+    "p": [
+     "“Ask for anything. I give you my word, in Rama's name.”",
+     "“जो चाहो माँग लो। राम की शपथ, मैं अवश्य दूँगा।”"
+    ]
+   },
+   {
+    "by": [
+     "Queen Kaikeyi",
+     "रानी कैकेयी"
+    ],
+    "p": [
+     "“Let Bharata be king. And let Rama live in the forest for fourteen years.”",
+     "“भरत को राज्य मिले। और राम चौदह वर्ष वन में रहें।”"
+    ]
+   },
+   {
+    "p": [
+     "The King fell to the ground. All night he begged her to ask for something else. She did not change her mind.",
+     "महाराज भूमि पर गिर पड़े। सारी रात वे कुछ और माँगने की विनती करते रहे। पर रानी का मन नहीं बदला।"
+    ]
+   },
+   {
+    "p": [
+     "In the morning, she told Shri Rama herself.",
+     "सुबह उन्होंने स्वयं श्री राम को यह बताया।"
+    ]
+   },
+   {
+    "by": [
+     "Shri Rama",
+     "श्री राम"
+    ],
+    "p": [
+     "“So be it, Mother. I will keep my father's word. I will leave today.”",
+     "“ऐसा ही होगा, माता। मैं पिता के वचन की रक्षा करूँगा। मैं आज ही वन जाऊँगा।”"
+    ]
+   },
+   {
+    "p": [
+     "He was as calm when he lost the kingdom as when it was offered to him.",
+     "राज्य मिलने पर वे जितने शांत थे, उसे खोने पर भी उतने ही शांत रहे।"
+    ]
+   }
+  ],
+  "q": [
+   "Whose fear are you carrying?",
+   "आप किसका डर अपने साथ लिए चल रहे हैं?"
+  ],
+  "p": [
+   "Kaikeyi loved Rama. It took one conversation to make her forget it.",
+   "कैकेयी राम से प्रेम करती थीं। एक बातचीत ने उन्हें यह भुला दिया।"
+  ],
+  "a": [
+   "Before you act on a fear, please ask yourself who gave it to you.",
+   "किसी डर के कारण कुछ करने से पहले, अपने आप से पूछिए कि यह डर आपको किसने दिया।"
+  ]
+ },
+ {
+  "n": 4,
+  "title": [
+   "Into the forest",
+   "वन की ओर"
+  ],
+  "note": [
+   "A father's grief, and Bharata's devotion",
+   "पिता का शोक, और भरत की भक्ति"
+  ],
+  "blocks": [
+   {
+    "by": [
+     "Shri Rama",
+     "श्री राम"
+    ],
+    "p": [
+     "“The forest is hard, Sita. Please stay here with my mother.”",
+     "“वन का जीवन कठिन है, सीते। तुम यहीं माता के पास रहो।”"
+    ]
+   },
+   {
+    "by": [
+     "Mata Sita",
+     "माता सीता"
+    ],
+    "p": [
+     "“I will walk ahead of you, and clear the thorns from your path.”",
+     "“मैं आपके आगे-आगे चलूँगी, और आपके मार्ग के काँटे हटाऊँगी।”"
+    ]
+   },
+   {
+    "p": [
+     "Lakshmana would not stay behind either. The whole city wept, and walked after their chariot.",
+     "लक्ष्मण भी पीछे रहने को तैयार नहीं हुए। सारा नगर रोता हुआ उनके रथ के पीछे चल पड़ा।"
+    ]
+   },
+   {
+    "p": [
+     "By the Ganga, Guha, king of the Nishadas, embraced him.",
+     "गंगा के तट पर निषादराज गुह ने उन्हें गले लगा लिया।"
+    ]
+   },
+   {
+    "by": [
+     "Guha",
+     "निषादराज गुह"
+    ],
+    "p": [
+     "“This kingdom is yours. What may I do for you?”",
+     "“यह राज्य आपका ही है। कहिए, मैं आपके लिए क्या करूँ?”"
+    ]
+   },
+   {
+    "p": [
+     "Shri Rama took nothing for himself. He only asked for food for his father's horses. At dawn, a boat carried them across.",
+     "श्री राम ने अपने लिए कुछ नहीं लिया। बस, पिता के घोड़ों के लिए चारा माँगा। भोर होते ही, नाव उन्हें पार ले गई।"
+    ]
+   },
+   {
+    "p": [
+     "In Ayodhya, King Dasharatha could no longer see. He called out to Rama, and in that grief he left this world.",
+     "अयोध्या में महाराज दशरथ की आँखों की ज्योति जा चुकी थी। उन्होंने राम को पुकारा, और उसी शोक में प्राण त्याग दिए।"
+    ]
+   },
+   {
+    "p": [
+     "Bharata had known nothing of this. He refused the throne, and came to Chitrakuta with the whole city.",
+     "भरत को इस सब का कुछ पता नहीं था। उन्होंने राजसिंहासन ठुकरा दिया, और पूरे नगर के साथ चित्रकूट आए।"
+    ]
+   },
+   {
+    "by": [
+     "Bharata",
+     "भरत"
+    ],
+    "p": [
+     "“Please come home, brother.”",
+     "“भैया, कृपया घर लौट चलिए।”"
+    ]
+   },
+   {
+    "by": [
+     "Shri Rama",
+     "श्री राम"
+    ],
+    "p": [
+     "“The ocean may cross its shore, Bharata. I will not break our father's word.”",
+     "“समुद्र अपनी मर्यादा छोड़ दे, भरत, पर मैं पिता का वचन नहीं तोड़ूँगा।”"
+    ]
+   },
+   {
+    "ask": [
+     "What will you do with a throne you never asked for?",
+     "जो सिंहासन आपने माँगा ही नहीं, उसका आप क्या करेंगे?"
+    ],
+    "you": [
+     "You are Bharata.",
+     "आप भरत हैं।"
+    ],
+    "opts": [
+     [
+      [
+       "Sit on it",
+       "उस पर बैठूँगा"
+      ],
+      [
+       "“No. What belongs to my brother can never be mine.”",
+       "“नहीं। जो मेरे भैया का है, वह मेरा कभी नहीं हो सकता।”"
+      ]
+     ],
+     [
+      [
+       "Leave it empty",
+       "उसे खाली छोड़ दूँगा"
+      ],
+      [
+       "A city without a king would suffer. Bharata could not allow that.",
+       "राजा के बिना प्रजा कष्ट पाती। भरत यह नहीं होने दे सकते थे।"
+      ]
+     ],
+     [
+      [
+       "Keep it safe for him",
+       "उनके लिए सँभालकर रखूँगा"
+      ],
+      [
+       "“Please give me your sandals, brother. They will rule. I will only serve.”",
+       "“भैया, अपनी चरण-पादुकाएँ मुझे दे दीजिए। राज्य वे करेंगी। मैं केवल सेवा करूँगा।”"
+      ]
+     ]
+    ]
+   },
+   {
+    "p": [
+     "He carried the sandals home on his own head, and placed them on the throne.",
+     "वे पादुकाएँ अपने सिर पर रखकर लाए, और उन्हें सिंहासन पर विराजमान किया।"
+    ]
+   },
+   {
+    "by": [
+     "Bharata",
+     "भरत"
+    ],
+    "p": [
+     "“This kingdom is only in my care, until he returns.”",
+     "“यह राज्य केवल मेरे पास धरोहर है, उनके लौटने तक।”"
+    ]
+   },
+   {
+    "p": [
+     "For fourteen years, he lived as simply as his brother did in the forest.",
+     "चौदह वर्षों तक वे वैसे ही सादगी से रहे, जैसे वन में उनके भैया।"
+    ]
+   }
+  ],
+  "q": [
+   "What are you holding that is not yours to keep?",
+   "आपके पास ऐसा क्या है, जो केवल धरोहर है?"
+  ],
+  "p": [
+   "Bharata could have kept everything. He chose to look after it for someone else.",
+   "भरत सब कुछ रख सकते थे। उन्होंने उसे किसी और के लिए सँभालना चुना।"
+  ],
+  "a": [
+   "Please think of one thing that is in your care, and look after it a little better.",
+   "जो कुछ आपको सौंपा गया है, उसमें से किसी एक का थोड़ा और ध्यान रखिए।"
+  ]
+ },
+ {
+  "n": 5,
+  "title": [
+   "The golden deer",
+   "स्वर्ण मृग"
+  ],
+  "note": [
+   "Maricha's disguise, and how Mata Sita was taken",
+   "मारीच का छल, और माता सीता का हरण"
+  ],
+  "blocks": [
+   {
+    "p": [
+     "The exile was almost over. They lived happily at Panchavati, in a hut that Lakshmana had built by the Godavari.",
+     "वनवास पूरा होने को था। गोदावरी के तट पर, पंचवटी में, लक्ष्मण की बनाई कुटिया में वे सुख से रहते थे।"
+    ]
+   },
+   {
+    "p": [
+     "In Lanka, Ravana asked Maricha to take the form of a golden deer.",
+     "लंका में रावण ने मारीच से सोने का मृग बनने को कहा।"
+    ]
+   },
+   {
+    "by": [
+     "Maricha",
+     "मारीच"
+    ],
+    "p": [
+     "“O King, many will tell you what is pleasant. Few will tell you what is good for you, and fewer still will listen. Please do not do this.”",
+     "“राजन, मीठा बोलने वाले बहुत मिलेंगे। हित की बात कहने वाले कम हैं, और सुनने वाले उनसे भी कम। कृपया ऐसा मत कीजिए।”"
+    ]
+   },
+   {
+    "p": [
+     "Ravana did not listen. And so a deer of gold stepped out from between the trees.",
+     "रावण ने नहीं सुना। और एक दिन, वृक्षों के बीच से सोने का एक मृग निकल आया।"
+    ]
+   },
+   {
+    "by": [
+     "Mata Sita",
+     "माता सीता"
+    ],
+    "p": [
+     "“How beautiful it is. Please bring it for me.”",
+     "“यह कितना सुंदर है। कृपया इसे मेरे लिए ले आइए।”"
+    ]
+   },
+   {
+    "by": [
+     "Lakshmana",
+     "लक्ष्मण"
+    ],
+    "p": [
+     "“Brother, no such deer exists. I fear this is Maricha.”",
+     "“भैया, ऐसा मृग होता ही नहीं। मुझे लगता है, यह मारीच है।”"
+    ]
+   },
+   {
+    "p": [
+     "Shri Rama followed it far into the forest. As Maricha fell, he called out in Rama's own voice.",
+     "श्री राम उसके पीछे वन में बहुत दूर निकल गए। गिरते-गिरते मारीच ने राम के ही स्वर में पुकारा।"
+    ]
+   },
+   {
+    "by": [
+     "Maricha",
+     "मारीच"
+    ],
+    "p": [
+     "“Sita! Lakshmana!”",
+     "“हा सीते! हा लक्ष्मण!”"
+    ]
+   },
+   {
+    "ask": [
+     "Mata Sita asks you to go. Shri Rama asked you to stay.",
+     "माता सीता आपसे जाने को कह रही हैं। श्री राम ने रुकने को कहा था।"
+    ],
+    "you": [
+     "You are Lakshmana.",
+     "आप लक्ष्मण हैं।"
+    ],
+    "opts": [
+     [
+      [
+       "I will stay",
+       "मैं यहीं रुकूँगा"
+      ],
+      [
+       "“No one can defeat my brother, Devi. Please do not be afraid.” But in her fear, she could not hear him.",
+       "“देवी, मेरे भैया को कोई पराजित नहीं कर सकता। कृपया डरिए मत।” पर भय के उस क्षण में, वे उनकी बात सुन न सकीं।"
+      ]
+     ],
+     [
+      [
+       "I will go to him",
+       "मैं भैया के पास जाऊँगा"
+      ],
+      [
+       "“May the guardians of this forest protect you. I will bring him back.”",
+       "“इस वन के देवता आपकी रक्षा करें। मैं भैया को लेकर लौटूँगा।”"
+      ]
+     ]
+    ]
+   },
+   {
+    "p": [
+     "Then a holy man came to the door. Mata Sita welcomed him, as a guest should be welcomed.",
+     "तभी द्वार पर एक साधु आए। माता सीता ने अतिथि की तरह उनका आदर किया।"
+    ]
+   },
+   {
+    "p": [
+     "It was Ravana. He carried her away, and the whole forest cried out for her.",
+     "वह रावण था। वह उन्हें हर ले गया, और सारा वन उनके लिए रो उठा।"
+    ]
+   },
+   {
+    "p": [
+     "When the brothers returned, the hut was empty.",
+     "जब दोनों भाई लौटे, कुटिया सूनी थी।"
+    ]
+   }
+  ],
+  "q": [
+   "What looks perfect to you right now?",
+   "इस समय आपको क्या बिल्कुल उत्तम लग रहा है?"
+  ],
+  "p": [
+   "The deer was made beautiful for one reason: to draw them away from what truly mattered.",
+   "उस मृग को सुंदर बनाने का एक ही कारण था, उन्हें उससे दूर ले जाना जो सच में प्रिय था।"
+  ],
+  "a": [
+   "If something looks too perfect, please wait one day before you follow it.",
+   "कुछ बहुत ही उत्तम लगे, तो उसके पीछे जाने से पहले एक दिन रुक जाइए।"
+  ]
+ },
+ {
+  "n": 6,
+  "title": [
+   "Friends in exile",
+   "वनवास के मित्र"
+  ],
+  "note": [
+   "Jatayu, Mata Shabari, Hanuman ji, and Vali's question",
+   "जटायु, माता शबरी, हनुमान जी, और वाली का प्रश्न"
+  ],
+  "blocks": [
+   {
+    "p": [
+     "Jatayu, the old king of birds, heard Mata Sita's cry.",
+     "पक्षीराज जटायु ने माता सीता की पुकार सुनी।"
+    ]
+   },
+   {
+    "by": [
+     "Jatayu",
+     "जटायु"
+    ],
+    "p": [
+     "“I am old, and you are young and armed. Even so, while I live, you will not take her.”",
+     "“मैं वृद्ध हूँ, और तुम युवा और शस्त्रधारी। फिर भी, मेरे जीते जी तुम उन्हें नहीं ले जा सकते।”"
+    ]
+   },
+   {
+    "p": [
+     "He fought until his wings were cut. With his last breath, he told Shri Rama which way she had gone. Rama gave him the last rites of a father.",
+     "पंख कट जाने तक वे लड़ते रहे। अंतिम साँस में उन्होंने श्री राम को बताया कि माता किस दिशा में गईं। राम ने पिता की तरह उनका अंतिम संस्कार किया।"
+    ]
+   },
+   {
+    "p": [
+     "Mata Shabari had waited many years for one guest.",
+     "माता शबरी ने एक अतिथि की वर्षों तक प्रतीक्षा की थी।"
+    ]
+   },
+   {
+    "by": [
+     "Mata Shabari",
+     "माता शबरी"
+    ],
+    "p": [
+     "“My prayers are complete today. Please, come and sit.”",
+     "“आज मेरी तपस्या पूरी हुई। आइए प्रभु, बैठिए।”"
+    ]
+   },
+   {
+    "p": [
+     "She gave him fruit from the forest. People lovingly tell that she tasted each berry first, so that he would have only the sweet ones.",
+     "उन्होंने वन के फल अर्पित किए। लोग प्रेम से कहते हैं कि वे हर बेर पहले स्वयं चखती थीं, ताकि प्रभु को केवल मीठे बेर मिलें।"
+    ]
+   },
+   {
+    "p": [
+     "By a mountain lake, a gentle voice greeted them.",
+     "पर्वत के पास, एक कोमल स्वर ने उनका अभिवादन किया।"
+    ]
+   },
+   {
+    "by": [
+     "Hanuman ji",
+     "हनुमान जी"
+    ],
+    "p": [
+     "“You look like kings, and you dress like sages. May I ask who you are?”",
+     "“आप राजाओं जैसे दिखते हैं, और वेश तपस्वियों का है। क्या मैं जान सकता हूँ, आप कौन हैं?”"
+    ]
+   },
+   {
+    "by": [
+     "Shri Rama",
+     "श्री राम"
+    ],
+    "p": [
+     "“Lakshmana, listen to how beautifully he speaks. Not one word is out of place.”",
+     "“लक्ष्मण, सुनो, ये कितना सुंदर बोलते हैं। एक भी शब्द अनुचित नहीं।”"
+    ]
+   },
+   {
+    "p": [
+     "Hanuman ji took them to Sugriva, whose brother Vali had taken his home and his wife. With fire as witness, they became friends.",
+     "हनुमान जी उन्हें सुग्रीव के पास ले गए, जिनका घर और पत्नी उनके भाई वाली ने छीन लिए थे। अग्नि को साक्षी मानकर, वे मित्र बने।"
+    ]
+   },
+   {
+    "p": [
+     "When the two brothers fought, Shri Rama's arrow struck Vali from behind the trees.",
+     "जब दोनों भाई लड़े, तब वृक्षों के पीछे से श्री राम का बाण वाली को लगा।"
+    ]
+   },
+   {
+    "by": [
+     "Vali",
+     "वाली"
+    ],
+    "p": [
+     "“I was not fighting you, Rama. How was this right?”",
+     "“मैं आपसे तो नहीं लड़ रहा था, राम। यह धर्म कैसे हुआ?”"
+    ]
+   },
+   {
+    "ask": [
+     "What does your heart say?",
+     "आपका मन क्या कहता है?"
+    ],
+    "you": [
+     "Both have spoken. People still think about this today.",
+     "लोग आज भी इस पर विचार करते हैं।"
+    ],
+    "opts": [
+     [
+      [
+       "Please hear Shri Rama",
+       "पहले श्री राम की बात सुनूँगा"
+      ],
+      [
+       "“You took your brother's wife while he was still alive. It is my duty to protect dharma. And I had given my friend my word.”",
+       "“भाई के जीवित रहते, तुमने उसकी पत्नी को छीन लिया। धर्म की रक्षा मेरा कर्तव्य है। और मैंने अपने मित्र को वचन दिया था।”"
+      ]
+     ],
+     [
+      [
+       "Vali's question was fair",
+       "वाली का प्रश्न उचित था"
+      ],
+      [
+       "Many thoughtful people have felt this too. That is why the question was kept in the story.",
+       "बहुत से विचारशील लोगों को भी ऐसा ही लगा है। इसीलिए यह प्रश्न कथा में रखा गया है।"
+      ]
+     ],
+     [
+      [
+       "I accept his answer",
+       "मुझे उनका उत्तर स्वीकार है"
+      ],
+      [
+       "In the end, Vali folded his hands and accepted it too.",
+       "अंत में वाली ने भी हाथ जोड़कर इसे स्वीकार किया।"
+      ]
+     ]
+    ]
+   },
+   {
+    "by": [
+     "Vali",
+     "वाली"
+    ],
+    "p": [
+     "“Please look after my son, Angada.”",
+     "“मेरे पुत्र अंगद का ध्यान रखिएगा।”"
+    ]
+   },
+   {
+    "p": [
+     "Shri Rama promised that he would. Then the rains came, and they waited.",
+     "श्री राम ने वचन दिया। फिर वर्षा ऋतु आई, और वे प्रतीक्षा करने लगे।"
+    ]
+   }
+  ],
+  "q": [
+   "Is there someone you owe an explanation?",
+   "क्या कोई ऐसा है, जिसे आपको अपनी बात समझानी चाहिए?"
+  ],
+  "p": [
+   "Even Shri Rama stopped, and answered the one his arrow had struck.",
+   "श्री राम भी रुके, और उसे उत्तर दिया जिसे उनका बाण लगा था।"
+  ],
+  "a": [
+   "Please explain one of your decisions to someone it affected.",
+   "अपने किसी निर्णय का कारण उस व्यक्ति को समझाइए, जिस पर उसका असर पड़ा।"
+  ]
+ },
+ {
+  "n": 7,
+  "title": [
+   "The leap",
+   "समुद्र लंघन"
+  ],
+  "note": [
+   "Hanuman ji remembers his strength and finds Mata Sita",
+   "हनुमान जी को अपना बल याद आता है, और माता सीता मिलती हैं"
+  ],
+  "blocks": [
+   {
+    "p": [
+     "The search for Mata Sita reached the southern shore, and stopped. Lanka lay a hundred yojanas away, across the ocean.",
+     "माता सीता की खोज दक्षिण के तट पर आकर रुक गई। लंका सौ योजन दूर थी, समुद्र के उस पार।"
+    ]
+   },
+   {
+    "p": [
+     "One by one, they said how far they could leap. No one could cross and return. Hanuman ji sat apart, and said nothing.",
+     "एक-एक करके सबने बताया कि वे कितनी दूर छलाँग लगा सकते हैं। कोई पार जाकर लौट नहीं सकता था। हनुमान जी अलग बैठे थे, चुपचाप।"
+    ]
+   },
+   {
+    "by": [
+     "Jambavan",
+     "जाम्बवान"
+    ],
+    "p": [
+     "“Hanuman, son of the wind, why are you silent? As a child, you leapt towards the sun, thinking it was a fruit.”",
+     "“पवनपुत्र हनुमान, तुम चुप क्यों हो? बचपन में तुम सूर्य को फल समझकर, उसकी ओर उछल पड़े थे।”"
+    ]
+   },
+   {
+    "p": [
+     "“I will cross the ocean. I will find Mata Sita.”",
+     "“मैं समुद्र पार करूँगा। मैं माता सीता को खोजकर लाऊँगा।”"
+    ]
+   },
+   {
+    "p": [
+     "He pressed the mountain with his feet and rose into the sky. The ocean raced beneath him, and night was falling when he saw Lanka.",
+     "उन्होंने पर्वत को पैरों से दबाया, और आकाश में उड़ चले। नीचे समुद्र दौड़ता रहा, और संध्या होते-होते लंका दिखाई दी।"
+    ]
+   },
+   {
+    "p": [
+     "He made himself very small, and searched Lanka, house by house.",
+     "उन्होंने अपना रूप बहुत छोटा कर लिया, और लंका का एक-एक घर खोजा।"
+    ]
+   },
+   {
+    "p": [
+     "In a grove of Ashoka trees sat a lady in worn yellow, thin with grief, repeating only one name.",
+     "अशोक के वृक्षों के बीच एक देवी बैठी थीं, पुराने पीले वस्त्र में, शोक से दुर्बल, बस एक ही नाम लेती हुईं।"
+    ]
+   },
+   {
+    "by": [
+     "Mata Sita",
+     "माता सीता"
+    ],
+    "p": [
+     "“Rama.”",
+     "“राम।”"
+    ]
+   },
+   {
+    "p": [
+     "So that she would not be afraid, he stayed in the branches and softly told Rama's story. Then he gave her Rama's ring.",
+     "वे डर न जाएँ, इसलिए शाखाओं में बैठे-बैठे उन्होंने धीरे-धीरे राम कथा सुनाई। फिर उन्हें श्री राम की अँगूठी दी।"
+    ]
+   },
+   {
+    "by": [
+     "Hanuman ji",
+     "हनुमान जी"
+    ],
+    "p": [
+     "“Mother, please sit on my back. I will take you to him today.”",
+     "“माता, मेरी पीठ पर बैठ जाइए। मैं आज ही आपको प्रभु के पास ले चलता हूँ।”"
+    ]
+   },
+   {
+    "ask": [
+     "Will you go with him?",
+     "क्या आप उनके साथ जाएँगी?"
+    ],
+    "you": [
+     "You are Mata Sita.",
+     "आप माता सीता हैं।"
+    ],
+    "opts": [
+     [
+      [
+       "Yes, let us go now",
+       "हाँ, अभी चलते हैं"
+      ],
+      [
+       "“If they follow us over the ocean, my son, how will you fight them and carry me too?”",
+       "“पुत्र, समुद्र के ऊपर यदि उन्होंने पीछा किया, तो तुम मुझे सँभालोगे या उनसे लड़ोगे?”"
+      ]
+     ],
+     [
+      [
+       "No, I will wait for him",
+       "नहीं, मैं उनकी प्रतीक्षा करूँगी"
+      ],
+      [
+       "“When Shri Rama comes himself and takes me home, that will be worthy of him.”",
+       "“श्री राम स्वयं आएँ और मुझे ले जाएँ, यही उनके योग्य होगा।”"
+      ]
+     ]
+    ]
+   },
+   {
+    "p": [
+     "She gave him the jewel from her hair.",
+     "उन्होंने अपनी चूड़ामणि उतारकर दी।"
+    ]
+   },
+   {
+    "by": [
+     "Mata Sita",
+     "माता सीता"
+    ],
+    "p": [
+     "“Please tell him that I will wait for one more month.”",
+     "“उनसे कहना, मैं एक महीना और प्रतीक्षा करूँगी।”"
+    ]
+   },
+   {
+    "p": [
+     "Ravana's men set fire to his tail. He leapt from roof to roof, and golden Lanka burned.",
+     "रावण के सैनिकों ने उनकी पूँछ में आग लगा दी। वे छत से छत पर कूदते गए, और सोने की लंका जल उठी।"
+    ]
+   },
+   {
+    "by": [
+     "Hanuman ji",
+     "हनुमान जी"
+    ],
+    "p": [
+     "“I have seen Mata Sita.”",
+     "“मैंने माता सीता के दर्शन किए हैं।”"
+    ]
+   },
+   {
+    "p": [
+     "He said this first, so that no one would have to worry for even a moment.",
+     "यह बात उन्होंने सबसे पहले कही, ताकि किसी को एक पल भी चिंता न करनी पड़े।"
+    ]
+   }
+  ],
+  "q": [
+   "Who has forgotten how strong they are?",
+   "कौन अपना ही बल भूल बैठा है?"
+  ],
+  "p": [
+   "The strength was always within Hanuman ji. He needed a friend to remind him.",
+   "हनुमान जी में बल सदा से था। बस, एक मित्र को याद दिलाना पड़ा।"
+  ],
+  "a": [
+   "Please remind a friend of a strength they have forgotten.",
+   "किसी मित्र को उसकी वह शक्ति याद दिलाइए, जिसे वह भूल गया है।"
+  ]
+ },
+ {
+  "n": 8,
+  "title": [
+   "The bridge",
+   "सेतु"
+  ],
+  "note": [
+   "Vibhishana's choice, the ocean, and Nala's bridge",
+   "विभीषण का निर्णय, समुद्र, और नल का सेतु"
+  ],
+  "blocks": [
+   {
+    "by": [
+     "Vibhishana",
+     "विभीषण"
+    ],
+    "p": [
+     "“Brother, please return Mata Sita with honour. Why bring this war upon our people?”",
+     "“भैया, माता सीता को सम्मान के साथ लौटा दीजिए। अपने लोगों पर यह युद्ध क्यों लाते हैं?”"
+    ]
+   },
+   {
+    "by": [
+     "Ravana",
+     "रावण"
+    ],
+    "p": [
+     "“An open enemy is better than a brother who wishes me harm. Leave my sight.”",
+     "“बुरा चाहने वाले भाई से तो खुला शत्रु अच्छा। मेरी आँखों से दूर हो जाओ।”"
+    ]
+   },
+   {
+    "p": [
+     "So Vibhishana came, almost alone, to the other shore.",
+     "तब विभीषण समुद्र के इस पार आ गए।"
+    ]
+   },
+   {
+    "by": [
+     "Vibhishana",
+     "विभीषण"
+    ],
+    "p": [
+     "“I have left my home and my family. I ask Shri Rama for refuge.”",
+     "“मैं अपना घर और परिवार छोड़कर आया हूँ। मैं श्री राम की शरण चाहता हूँ।”"
+    ]
+   },
+   {
+    "ask": [
+     "He is Ravana's brother. What will you say?",
+     "ये रावण के भाई हैं। आप क्या कहेंगे?"
+    ],
+    "you": [
+     "You are Shri Rama.",
+     "आप श्री राम हैं।"
+    ],
+    "opts": [
+     [
+      [
+       "Ask Sugriva",
+       "सुग्रीव से पूछूँगा"
+      ],
+      [
+       "“He comes from the enemy's house. Please be careful, Lord.”",
+       "“ये शत्रु के घर से आए हैं, प्रभु। कृपया सावधान रहिए।”"
+      ]
+     ],
+     [
+      [
+       "Ask Hanuman ji",
+       "हनुमान जी से पूछूँगा"
+      ],
+      [
+       "“His face is calm, and his words are clear. I believe him, Lord.”",
+       "“इनका मुख शांत है, और वाणी स्पष्ट। प्रभु, मुझे इन पर विश्वास है।”"
+      ]
+     ],
+     [
+      [
+       "Welcome him",
+       "उनका स्वागत करूँगा"
+      ],
+      [
+       "“Whoever comes to me even once and says, ‘I am yours’, I will protect from every fear. This is my vow.”",
+       "“जो एक बार भी मेरे पास आकर कह दे, ‘मैं आपका हूँ’, उसे मैं हर भय से मुक्त कर देता हूँ। यह मेरा व्रत है।”"
+      ]
+     ]
+    ]
+   },
+   {
+    "p": [
+     "For three nights, Shri Rama lay on the shore and prayed to the ocean for a path. The ocean did not answer.",
+     "तीन रातों तक श्री राम तट पर लेटे, समुद्र से मार्ग की प्रार्थना करते रहे। समुद्र ने उत्तर नहीं दिया।"
+    ]
+   },
+   {
+    "p": [
+     "Then he lifted his bow, and the sea trembled.",
+     "तब उन्होंने धनुष उठाया, और समुद्र काँप उठा।"
+    ]
+   },
+   {
+    "by": [
+     "The Ocean",
+     "समुद्र देव"
+    ],
+    "p": [
+     "“Forgive me, Rama. Nala is a great builder. Let him lay the stones, and I will hold them up.”",
+     "“क्षमा कीजिए, राम। नल कुशल शिल्पी हैं। वे शिलाएँ रखें, मैं उन्हें थामे रहूँगा।”"
+    ]
+   },
+   {
+    "p": [
+     "Thousands of hands carried trees and mountains to the shore. Fourteen yojanas were built on the first day, then twenty, twenty-one, twenty-two and twenty-three. In five days, the bridge had reached Lanka.",
+     "हज़ारों हाथ वृक्ष और पर्वत उठाकर तट तक लाए। पहले दिन चौदह योजन सेतु बना, फिर बीस, इक्कीस, बाईस और तेईस। पाँच दिनों में सेतु लंका तक पहुँच गया।"
+    ]
+   },
+   {
+    "p": [
+     "People lovingly tell of a little squirrel, who shook sand between the stones. Shri Rama stroked its back in thanks.",
+     "लोग प्रेम से एक नन्ही गिलहरी की कथा सुनाते हैं, जो शिलाओं के बीच रेत डालती थी। श्री राम ने स्नेह से उसकी पीठ सहलाई।"
+    ]
+   },
+   {
+    "p": [
+     "What no one could have crossed alone, they crossed together.",
+     "जिसे कोई अकेला पार नहीं कर सकता था, उसे सबने मिलकर पार किया।"
+    ]
+   }
+  ],
+  "q": [
+   "Who from the other side deserves your trust?",
+   "दूसरी ओर का कौन व्यक्ति आपके विश्वास के योग्य है?"
+  ],
+  "p": [
+   "Vibhishana loved his brother. He could not stand beside what was wrong.",
+   "विभीषण अपने भाई से प्रेम करते थे। पर वे अन्याय के साथ खड़े नहीं रह सके।"
+  ],
+  "a": [
+   "Please listen fully to one honest person who disagrees with you.",
+   "जो आपसे असहमत है, ऐसे किसी एक सच्चे व्यक्ति की बात पूरी सुनिए।"
+  ]
+ },
+ {
+  "n": 9,
+  "title": [
+   "The war of brothers",
+   "भाइयों का युद्ध"
+  ],
+  "note": [
+   "Kumbhakarna, Indrajit, and the mountain of herbs",
+   "कुंभकर्ण, इंद्रजित, और औषधियों का पर्वत"
+  ],
+  "blocks": [
+   {
+    "p": [
+     "Before the war, Shri Rama sent Angada with one last offer of peace.",
+     "युद्ध से पहले, श्री राम ने अंगद को शांति का अंतिम संदेश देकर भेजा।"
+    ]
+   },
+   {
+    "by": [
+     "Angada",
+     "अंगद"
+    ],
+    "p": [
+     "“Return Mata Sita with respect, and ask for his forgiveness. He will give it.”",
+     "“माता सीता को आदर से लौटा दीजिए, और क्षमा माँग लीजिए। वे क्षमा कर देंगे।”"
+    ]
+   },
+   {
+    "p": [
+     "Ravana refused. And so the war began.",
+     "रावण ने मना कर दिया। और युद्ध आरंभ हुआ।"
+    ]
+   },
+   {
+    "p": [
+     "When his greatest warriors had fallen, Ravana woke his brother, the giant Kumbhakarna.",
+     "जब बड़े-बड़े योद्धा नहीं रहे, तब रावण ने अपने विशालकाय भाई कुंभकर्ण को जगाया।"
+    ]
+   },
+   {
+    "by": [
+     "Kumbhakarna",
+     "कुंभकर्ण"
+    ],
+    "p": [
+     "“You did not ask anyone before you did this, brother. It was wrong.”",
+     "“यह करने से पहले तुमने किसी से पूछा नहीं, भैया। यह अनुचित था।”"
+    ]
+   },
+   {
+    "ask": [
+     "You know that he is wrong. What will you do?",
+     "आप जानते हैं कि वे ग़लत हैं। आप क्या करेंगे?"
+    ],
+    "you": [
+     "You are Kumbhakarna.",
+     "आप कुंभकर्ण हैं।"
+    ],
+    "opts": [
+     [
+      [
+       "Refuse to fight",
+       "युद्ध से मना कर दूँगा"
+      ],
+      [
+       "“My heart says so. But I cannot leave my brother alone today.”",
+       "“मन तो यही कहता है। पर आज मैं अपने भाई को अकेला नहीं छोड़ सकता।”"
+      ]
+     ],
+     [
+      [
+       "Stand beside him",
+       "उनके साथ खड़ा रहूँगा"
+      ],
+      [
+       "“I will go, brother. Not because you are right, but because you are my brother.”",
+       "“मैं जाऊँगा, भैया। इसलिए नहीं कि तुम सही हो, बल्कि इसलिए कि तुम मेरे भाई हो।”"
+      ]
+     ]
+    ]
+   },
+   {
+    "p": [
+     "Kumbhakarna fell like a mountain. That night, Ravana wept for his brother.",
+     "कुंभकर्ण पर्वत की तरह गिरे। उस रात रावण अपने भाई के लिए रो पड़ा।"
+    ]
+   },
+   {
+    "p": [
+     "Then Indrajit fought from inside the clouds, where no one could see him. The whole army fell, and even Shri Rama and Lakshmana.",
+     "फिर इंद्रजित मेघों में छिपकर लड़ा, जहाँ उसे कोई देख नहीं सकता था। सारी सेना गिर पड़ी, और श्री राम तथा लक्ष्मण भी।"
+    ]
+   },
+   {
+    "p": [
+     "Old Jambavan, badly hurt, asked only one question.",
+     "घायल, वृद्ध जाम्बवान ने बस एक ही प्रश्न पूछा।"
+    ]
+   },
+   {
+    "by": [
+     "Jambavan",
+     "जाम्बवान"
+    ],
+    "p": [
+     "“Is Hanuman alive? If he lives, then all of us live.”",
+     "“क्या हनुमान जीवित हैं? वे जीवित हैं, तो हम सब जीवित हैं।”"
+    ]
+   },
+   {
+    "p": [
+     "Hanuman ji flew to the Himalayas, where four healing herbs shine at night.",
+     "हनुमान जी हिमालय पहुँचे, जहाँ चार दिव्य औषधियाँ रात में चमकती हैं।"
+    ]
+   },
+   {
+    "ask": [
+     "The herbs have hidden their light. What will you do?",
+     "औषधियों ने अपना प्रकाश छिपा लिया है। आप क्या करेंगे?"
+    ],
+    "you": [
+     "You are Hanuman ji. They are needed before dawn.",
+     "आप हनुमान जी हैं। भोर से पहले लौटना है।"
+    ],
+    "opts": [
+     [
+      [
+       "Search every slope",
+       "हर ढलान पर खोजूँगा"
+      ],
+      [
+       "There is no time. The night is passing.",
+       "समय नहीं है। रात बीत रही है।"
+      ]
+     ],
+     [
+      [
+       "Return without them",
+       "उनके बिना लौट जाऊँगा"
+      ],
+      [
+       "“They are waiting for me. I cannot go back with empty hands.”",
+       "“सब मेरी राह देख रहे हैं। मैं खाली हाथ नहीं लौट सकता।”"
+      ]
+     ],
+     [
+      [
+       "Carry the whole mountain",
+       "पूरा पर्वत उठा लूँगा"
+      ],
+      [
+       "“Then I will take the whole mountain.”",
+       "“तो मैं पूरा पर्वत ही ले चलूँगा।”"
+      ]
+     ]
+    ]
+   },
+   {
+    "p": [
+     "The fragrance of the herbs was enough. Every wound healed. Then Hanuman ji carried the mountain back to its place.",
+     "औषधियों की सुगंध ही बहुत थी। सारे घाव भर गए। फिर हनुमान जी पर्वत को वापस उसके स्थान पर रख आए।"
+    ]
+   },
+   {
+    "p": [
+     "Lakshmana fought Indrajit for three days and three nights. At last, the unseen warrior fell.",
+     "लक्ष्मण तीन दिन और तीन रात इंद्रजित से लड़ते रहे। अंत में, वह अदृश्य योद्धा गिर पड़ा।"
+    ]
+   }
+  ],
+  "q": [
+   "Which true thing have you been waiting to say?",
+   "कौन सी सच्ची बात आप कहने से टाल रहे हैं?"
+  ],
+  "p": [
+   "Kumbhakarna told his brother the truth. But by then, the war had already begun.",
+   "कुंभकर्ण ने अपने भाई से सच कहा। पर तब तक युद्ध आरंभ हो चुका था।"
+  ],
+  "a": [
+   "Please say one true thing, kindly, before it becomes a quarrel.",
+   "कोई एक सच्ची बात प्यार से कह दीजिए, इससे पहले कि वह झगड़ा बन जाए।"
+  ]
+ },
+ {
+  "n": 10,
+  "title": [
+   "The last arrow",
+   "अंतिम बाण"
+  ],
+  "note": [
+   "Shri Rama faces Ravana",
+   "श्री राम और रावण का युद्ध"
+  ],
+  "blocks": [
+   {
+    "p": [
+     "Ravana had lost his brothers and his sons. Now he remembered Lord Brahma's words.",
+     "रावण अपने भाइयों और पुत्रों को खो चुका था। अब उसे ब्रह्मा जी की बात याद आई।"
+    ]
+   },
+   {
+    "by": [
+     "Lord Brahma",
+     "ब्रह्मा जी"
+    ],
+    "p": [
+     "“You did not ask to be safe from humans.”",
+     "“तुमने मनुष्यों से रक्षा नहीं माँगी।”"
+    ]
+   },
+   {
+    "p": [
+     "Indra sent his own chariot, with Matali to drive it. Shri Rama walked around it with respect, and stepped in.",
+     "इंद्र ने अपना रथ भेजा, मातलि उसके सारथी थे। श्री राम ने आदर से रथ की परिक्रमा की, और उस पर विराजे।"
+    ]
+   },
+   {
+    "p": [
+     "The wind stood still. The sun grew pale. Both armies forgot to fight, and only watched.",
+     "वायु थम गई। सूर्य मंद पड़ गया। दोनों सेनाएँ लड़ना भूलकर, बस देखती रह गईं।"
+    ]
+   },
+   {
+    "p": [
+     "Each time one of Ravana's heads fell, another rose in its place.",
+     "रावण का एक शीश गिरता, तो उसकी जगह दूसरा उग आता।"
+    ]
+   },
+   {
+    "ask": [
+     "Please put out the ten fires.",
+     "इन दस अग्नियों को शांत कीजिए।"
+    ],
+    "you": [
+     "You are Shri Rama.",
+     "आप श्री राम हैं।"
+    ],
+    "opts": [
+     [
+      [
+       "Release an arrow",
+       "बाण छोड़िए"
+      ],
+      [
+       "They went dark. And they lit again.",
+       "वे बुझ गईं। और फिर जल उठीं।"
+      ]
+     ],
+     [
+      [
+       "Once more",
+       "एक बार फिर"
+      ],
+      [
+       "A hundred times they fell. A hundred times they rose.",
+       "सौ बार वे बुझीं। सौ बार फिर जल उठीं।"
+      ]
+     ],
+     [
+      [
+       "Listen to Matali",
+       "मातलि की बात सुनिए"
+      ],
+      [
+       "“The time has come, Lord. Please use the arrow that Lord Brahma made.”",
+       "“प्रभु, समय आ गया है। ब्रह्मा जी के बनाए उस बाण का प्रयोग कीजिए।”"
+      ]
+     ],
+     [
+      [
+       "The last arrow",
+       "अंतिम बाण"
+      ],
+      [
+       "It had the wind in its feathers, and the sun in its point. It found Ravana's heart.",
+       "उसके पंखों में वायु थी, और नोक में सूर्य। वह बाण रावण के हृदय तक पहुँचा।"
+      ]
+     ]
+    ]
+   },
+   {
+    "p": [
+     "The ten fires went out, and the whole world could breathe again.",
+     "दसों अग्नियाँ शांत हो गईं, और सारे संसार ने चैन की साँस ली।"
+    ]
+   },
+   {
+    "p": [
+     "Vibhishana wept for his brother.",
+     "विभीषण अपने भाई के लिए रो पड़े।"
+    ]
+   },
+   {
+    "by": [
+     "Shri Rama",
+     "श्री राम"
+    ],
+    "p": [
+     "“Enmity ends with death. He is now my brother as much as yours. Please give him his last rites with honour.”",
+     "“वैर मृत्यु के साथ समाप्त हो जाता है। अब वे जैसे तुम्हारे भाई हैं, वैसे ही मेरे भी। सम्मान के साथ उनका अंतिम संस्कार करो।”"
+    ]
+   }
+  ],
+  "q": [
+   "What do you keep starting again?",
+   "आप किस काम को बार-बार आरंभ करते हैं?"
+  ],
+  "p": [
+   "Shri Rama did not win through anger. He stayed calm, listened to good advice, and finished what had to be finished.",
+   "श्री राम क्रोध से नहीं जीते। वे शांत रहे, अच्छी सलाह सुनी, और जो पूरा करना था उसे पूरा किया।"
+  ],
+  "a": [
+   "Please choose one thing you keep restarting, and finish it.",
+   "जिस एक काम को आप बार-बार आरंभ करते हैं, उसे आज पूरा कीजिए।"
+  ]
+ },
+ {
+  "n": 11,
+  "title": [
+   "The return",
+   "अयोध्या वापसी"
+  ],
+  "note": [
+   "Mata Sita's courage, the Pushpaka, and the lamps",
+   "माता सीता का साहस, पुष्पक, और दीप"
+  ],
+  "blocks": [
+   {
+    "by": [
+     "Hanuman ji",
+     "हनुमान जी"
+    ],
+    "p": [
+     "“Mother, Shri Rama has won. You are free.”",
+     "“माता, श्री राम की विजय हुई। अब आप मुक्त हैं।”"
+    ]
+   },
+   {
+    "p": [
+     "Mata Sita was so happy that she could not speak.",
+     "माता सीता इतनी प्रसन्न हुईं कि कुछ बोल न सकीं।"
+    ]
+   },
+   {
+    "p": [
+     "But when she came before Shri Rama, he spoke like a king, and not like a husband. The world would doubt her, he said.",
+     "पर जब वे श्री राम के सामने आईं, तो वे पति की तरह नहीं, राजा की तरह बोले। उन्होंने कहा, संसार उन पर संदेह करेगा।"
+    ]
+   },
+   {
+    "ask": [
+     "What will you say to him?",
+     "आप उनसे क्या कहेंगी?"
+    ],
+    "you": [
+     "You are Mata Sita. Everyone is watching.",
+     "आप माता सीता हैं। सब देख रहे हैं।"
+    ],
+    "opts": [
+     [
+      [
+       "You know my heart",
+       "आप मेरा मन जानते हैं"
+      ],
+      [
+       "“We have grown together since we were young. How can you not know me?”",
+       "“हम बचपन से साथ रहे हैं। फिर भी आपने मुझे नहीं पहचाना?”"
+      ]
+     ],
+     [
+      [
+       "Why did you not say this before?",
+       "यह पहले क्यों नहीं कहा?"
+      ],
+      [
+       "“When you sent Hanuman to find me, why did you not tell me this then?”",
+       "“जब आपने हनुमान को मुझे खोजने भेजा था, तब यह क्यों नहीं कहा?”"
+      ]
+     ],
+     [
+      [
+       "Let Agni be my witness",
+       "अग्निदेव मेरे साक्षी हों"
+      ],
+      [
+       "“Lakshmana, please light a fire. If my heart has never left Rama, may Agni protect me.”",
+       "“लक्ष्मण, अग्नि प्रज्वलित करो। यदि मेरा मन कभी राम से अलग नहीं हुआ, तो अग्निदेव मेरी रक्षा करें।”"
+      ]
+     ]
+    ]
+   },
+   {
+    "p": [
+     "The fire did not harm her. Agni himself rose from it, and gave her back.",
+     "अग्नि ने उन्हें छुआ तक नहीं। स्वयं अग्निदेव प्रकट हुए, और उन्हें लौटाया।"
+    ]
+   },
+   {
+    "by": [
+     "Agni Dev",
+     "अग्निदेव"
+    ],
+    "p": [
+     "“She is pure. Please accept her.”",
+     "“ये पवित्र हैं। इन्हें स्वीकार कीजिए।”"
+    ]
+   },
+   {
+    "by": [
+     "Shri Rama",
+     "श्री राम"
+    ],
+    "p": [
+     "“I never doubted her, not for a moment. I wished the three worlds to know it too.”",
+     "“मुझे इन पर कभी संदेह नहीं था, एक पल के लिए भी नहीं। मैं चाहता था कि तीनों लोक भी यह जान लें।”"
+    ]
+   },
+   {
+    "p": [
+     "The Pushpaka carried them home, high above all the places they had walked.",
+     "पुष्पक विमान उन्हें घर ले चला, उन सब स्थानों के ऊपर से, जहाँ वे पैदल चले थे।"
+    ]
+   },
+   {
+    "by": [
+     "Shri Rama",
+     "श्री राम"
+    ],
+    "p": [
+     "“Look, Sita. That bridge was built for you.”",
+     "“देखो सीते, वह सेतु तुम्हारे लिए बना था।”"
+    ]
+   },
+   {
+    "p": [
+     "Fourteen years were complete. Bharata was waiting with the sandals.",
+     "चौदह वर्ष पूरे हो चुके थे। भरत पादुकाएँ लिए प्रतीक्षा कर रहे थे।"
+    ]
+   },
+   {
+    "by": [
+     "Bharata",
+     "भरत"
+    ],
+    "p": [
+     "“I return to you what was always yours.”",
+     "“जो सदा से आपका था, वह आपको लौटाता हूँ।”"
+    ]
+   },
+   {
+    "p": [
+     "People tell that every home lit lamps to welcome them. We still do, every year.",
+     "कहते हैं, उनके स्वागत में हर घर में दीप जले। हम आज भी, हर वर्ष, दीप जलाते हैं।"
+    ]
+   },
+   {
+    "p": [
+     "Shri Rama was crowned, with Mata Sita beside him. In his kingdom, no one lived in fear.",
+     "माता सीता के साथ श्री राम का राज्याभिषेक हुआ। उनके राज्य में किसी को कोई भय नहीं था।"
+    ]
+   }
+  ],
+  "q": [
+   "Whom should you simply believe?",
+   "किस पर आपको बिना प्रश्न के विश्वास करना चाहिए?"
+  ],
+  "p": [
+   "Mata Sita had nothing to prove. She spoke her truth, with courage, in front of everyone.",
+   "माता सीता को कुछ सिद्ध नहीं करना था। उन्होंने सबके सामने, साहस से अपना सत्य कहा।"
+  ],
+  "a": [
+   "Please believe someone who has already shown you who they are.",
+   "जो आपको अपना सच्चा रूप दिखा चुका है, उस पर विश्वास कीजिए।"
+  ]
+ },
+ {
+  "n": 12,
+  "title": [
+   "What the city said",
+   "नगर ने क्या कहा"
+  ],
+  "note": [
+   "Mata Sita, Lava and Kusha",
+   "माता सीता, और लव-कुश"
+  ],
+  "blocks": [
+   {
+    "p": [
+     "This part comes from the last book, the Uttara Kanda. Many tellings end before it.",
+     "यह प्रसंग अंतिम कांड, उत्तर कांड से है। बहुत सी राम कथाएँ इससे पहले ही पूरी हो जाती हैं।"
+    ]
+   },
+   {
+    "p": [
+     "There was peace and plenty for many years. Then, a whisper began in the streets.",
+     "बहुत वर्षों तक सुख और शांति रही। फिर नगर की गलियों में एक फुसफुसाहट शुरू हुई।"
+    ]
+   },
+   {
+    "by": [
+     "A citizen",
+     "एक नागरिक"
+    ],
+    "p": [
+     "“She lived in Ravana's city. How could the King bring her back?”",
+     "“वे रावण के नगर में रहीं। महाराज उन्हें वापस कैसे ले आए?”"
+    ]
+   },
+   {
+    "ask": [
+     "The whisper has reached you.",
+     "यह बात आप तक पहुँची है।"
+    ],
+    "you": [
+     "You are one of the people of Ayodhya.",
+     "आप अयोध्या के एक नागरिक हैं।"
+    ],
+    "opts": [
+     [
+      [
+       "Pass it on",
+       "आगे बता दूँगा"
+      ],
+      [
+       "By morning, the whole city was saying it.",
+       "सुबह तक सारा नगर यही कह रहा था।"
+      ]
+     ],
+     [
+      [
+       "Let it stop with me",
+       "यह बात मुझ पर ही रुक जाएगी"
+      ],
+      [
+       "If everyone had done as you did, this story would have ended here, in joy.",
+       "यदि सबने आपकी तरह किया होता, तो यह कथा यहीं, आनंद में पूरी हो जाती।"
+      ]
+     ]
+    ]
+   },
+   {
+    "p": [
+     "Shri Rama knew that Mata Sita was pure. But he believed that a king belongs to his people. With a breaking heart, he let her go.",
+     "श्री राम जानते थे कि माता सीता पवित्र हैं। पर वे मानते थे कि राजा अपनी प्रजा का होता है। टूटे हुए हृदय से, उन्होंने उन्हें विदा किया।"
+    ]
+   },
+   {
+    "p": [
+     "Lakshmana took her across the Ganga, and wept as he told her why.",
+     "लक्ष्मण उन्हें गंगा के पार ले गए, और कारण बताते हुए रो पड़े।"
+    ]
+   },
+   {
+    "by": [
+     "Mata Sita",
+     "माता सीता"
+    ],
+    "p": [
+     "“Please tell the King that I do not grieve for myself. May no blame ever touch his name.”",
+     "“महाराज से कहना, मुझे अपने लिए दुख नहीं है। उनके नाम पर कभी कोई कलंक न लगे।”"
+    ]
+   },
+   {
+    "p": [
+     "Sage Valmiki welcomed her as a daughter. In his ashram, her twin sons were born, Lava and Kusha.",
+     "महर्षि वाल्मीकि ने उन्हें पुत्री की तरह आश्रय दिया। उनके आश्रम में जुड़वाँ पुत्रों का जन्म हुआ, लव और कुश।"
+    ]
+   },
+   {
+    "p": [
+     "He taught the boys a long song, about a prince, a bow, and a promise.",
+     "उन्होंने दोनों बालकों को एक लंबा गीत सिखाया, एक राजकुमार का, एक धनुष का, और एक वचन का।"
+    ]
+   },
+   {
+    "p": [
+     "Years later, at Shri Rama's great yajna, two boys began to sing. The hall fell silent. They looked just like the King.",
+     "वर्षों बाद, श्री राम के महान यज्ञ में, दो बालक गाने लगे। सभा मौन हो गई। वे बिल्कुल महाराज जैसे दिखते थे।"
+    ]
+   },
+   {
+    "by": [
+     "Shri Rama",
+     "श्री राम"
+    ],
+    "p": [
+     "“Whose story is this, children?”",
+     "“बालकों, यह किसकी कथा है?”"
+    ]
+   },
+   {
+    "by": [
+     "Lava and Kusha",
+     "लव-कुश"
+    ],
+    "p": [
+     "“It is yours, O King. Our teacher, Sage Valmiki, composed it.”",
+     "“यह आपकी ही कथा है, महाराज। हमारे गुरु, महर्षि वाल्मीकि ने इसे रचा है।”"
+    ]
+   },
+   {
+    "p": [
+     "He asked for Mata Sita. She came in red, her hands folded, and spoke one last time.",
+     "उन्होंने माता सीता को बुलवाया। वे लाल वस्त्र में, हाथ जोड़े आईं, और अंतिम बार बोलीं।"
+    ]
+   },
+   {
+    "by": [
+     "Mata Sita",
+     "माता सीता"
+    ],
+    "p": [
+     "“If I have never thought of anyone but Rama, may Mother Earth take me in her arms.”",
+     "“यदि मैंने राम के सिवा कभी किसी का विचार नहीं किया, तो धरती माता मुझे अपनी गोद में ले लें।”"
+    ]
+   },
+   {
+    "p": [
+     "The ground opened. Mother Earth rose on a shining throne, took her daughter in her lap, and they were gone.",
+     "धरती खुल गई। एक दिव्य सिंहासन पर धरती माता प्रकट हुईं, अपनी पुत्री को गोद में लिया, और वे दोनों ओझल हो गईं।"
+    ]
+   },
+   {
+    "p": [
+     "“As long as the mountains stand and the rivers flow, this story will be told among people.”",
+     "“जब तक धरती पर पर्वत और नदियाँ रहेंगी, तब तक लोगों में राम कथा सुनाई जाती रहेगी।”"
+    ]
+   }
+  ],
+  "q": [
+   "What will you allow to stop with you?",
+   "कौन सी बात आप पर आकर रुक जाएगी?"
+  ],
+  "p": [
+   "No one in the city meant great harm. Each of them only repeated a whisper.",
+   "नगर में किसी ने बड़ा बुरा नहीं चाहा था। सबने बस एक सुनी हुई बात दोहराई थी।"
+  ],
+  "a": [
+   "Please let one unkind rumour end with you.",
+   "किसी की एक बुरी बात को अपने तक आकर रुक जाने दीजिए।"
+  ]
+ }
+]

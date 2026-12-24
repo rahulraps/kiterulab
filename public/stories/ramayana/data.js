@@ -1,6 +1,6 @@
 window.TX={
 mark:["Ramayana","रामायण"],map:["Phases","पड़ाव"],scroll:["Scroll","स्क्रॉल करें"],close:["Close","बंद करें"],title:["Ramayana","रामायण"],
-intro:["Phase one: Ravana's boon. About three minutes.","पहला पड़ाव: रावण का वरदान। लगभग तीन मिनट।"],enter:["Begin the story","कथा शुरू करें"],quiet:["Without sound","बिना आवाज़"],
+about:["A free story you play in your browser, in English and Hindi. Twelve phases, about half an hour, nothing to download.","ब्राउज़र में चलने वाली निःशुल्क कथा, हिंदी और अंग्रेज़ी में। बारह पड़ाव, लगभग आधा घंटा, कुछ डाउनलोड नहीं करना।"],intro:["The whole story, in twelve phases.","पूरी कथा, बारह पड़ावों में।"],cont:["Continue the story","कथा आगे सुनें"],here:["You are here","आप यहाँ हैं"],all:["Begin again from phase one","पहले पड़ाव से फिर आरंभ करें"],enter:["Begin the story","कथा शुरू करें"],quiet:["Without sound","बिना आवाज़"],
 sndon:["Mute","आवाज़ बंद करें"],sndoff:["Turn sound on","आवाज़ चालू करें"],playb:["Play","चलाएँ"],pauseb:["Pause","रोकें"],nextb:["Next","आगे"],
 boon0:["I am pleased with you, my child. Ask for the boon you wish.", "वत्स, मैं तुम्हारे तप से प्रसन्न हूँ। जो वर चाहो, माँग लो।"],boon0s:["Lord Brahma speaks to you. You are Ravana.", "ब्रह्मा जी आपसे कह रहे हैं। आप रावण हैं।"],
 never:["“Lord, let me never die.”", "“प्रभु, मुझे अमर कर दीजिए।”"],

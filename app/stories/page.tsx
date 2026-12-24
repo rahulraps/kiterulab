@@ -1,24 +1,20 @@
+import type { CSSProperties } from "react";
 import type { Metadata } from "next";
 import SoonShelf from "../components/SoonShelf";
+import { KAHANI, OG, PLAY, STORY } from "../site";
 import styles from "./stories.module.css";
 
-export const metadata: Metadata = {
-  title: "Kiteru Lab Stories",
-  description:
-    "The stories we grew up with, told with care in English and Hindi. Begin with the Ramayana.",
-  openGraph: {
-    title: "Kiteru Lab Stories",
-    description: "The stories we grew up with, told with care.",
-    images: ["/stories/ramayana/img/flat_lanka.jpg"],
-  },
-  metadataBase: new URL(
-    process.env.VERCEL_PROJECT_PRODUCTION_URL
-      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-      : "http://localhost:3000",
-  ),
-};
+const title = "Kiteru Lab Stories: Ramayana in Hindi and English";
+const description =
+  "The stories we grew up with, told with care. Play or read the whole Ramayana in twelve parts, in Hindi and English. Mahabharata and Hanuman Chalisa are coming.";
 
-const PLAY = "/stories/ramayana";
+export const metadata: Metadata = {
+  title,
+  description,
+  alternates: { canonical: "/stories" },
+  openGraph: { title, description, url: "/stories", images: [{ url: OG, width: 1200, height: 630 }] },
+  twitter: { card: "summary_large_image", title, description, images: [OG] },
+};
 
 const PHASES = [
   ["Ravana's boon", "Why Lord Vishnu came to us as Shri Rama"],
@@ -62,7 +58,7 @@ export default function StoriesPage() {
         <a href={PLAY} className={`${styles.card} ${styles.ramayana}`}>
           <span className={styles.tag}>Begin now</span>
           <h2>Ramayana</h2>
-          <p>Phase one: Ravana&apos;s boon, and the birth of Shri Rama. About three minutes.</p>
+          <p>The whole story in twelve phases, from Ravana&apos;s boon to the lamps of Ayodhya. About half an hour.</p>
           <span className={styles.play}>
             Begin the story
             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -77,18 +73,27 @@ export default function StoriesPage() {
       <section className={styles.phases} id="phases">
         <h2>The Ramayana, in twelve phases</h2>
         <p className={styles.lead}>
-          Each phase has one choice to make and one small thing to carry into your own day.
+          Begin at the beginning, or open any phase. Each one asks you to choose, and gives you one small thing to carry into your own day.
         </p>
         <ol className={styles.rail} tabIndex={0}>
           {PHASES.map(([name, note], i) => (
-            <li key={name} className={i ? undefined : styles.ready}>
+            <li
+              key={name}
+              className={styles.ready}
+              style={{ "--im": `url(/stories/ramayana/img/c${i + 1}.jpg)` } as CSSProperties}
+            >
               <span className={styles.num}>{i + 1}</span>
-              <span className={styles.state}>{i ? "Soon" : "Ready"}</span>
-              <b>{i ? name : <a href={PLAY}>{name}</a>}</b>
+              <b>
+                <a href={i ? `${PLAY}#phase-${i + 1}` : PLAY}>{name}</a>
+              </b>
               <span>{note}</span>
             </li>
           ))}
         </ol>
+        <p className={styles.read}>
+          Prefer to read? <a href={STORY}>Read the Ramayana story in English</a> or{" "}
+          <a href={KAHANI} lang="hi">रामायण की कहानी हिंदी में पढ़िए</a>.
+        </p>
       </section>
 
       <footer className={styles.foot}>

@@ -1,0 +1,130 @@
+.shelf {
+  padding: 64px clamp(18px, 4vw, 56px) 0;
+}
+
+.shelf > h2 {
+  font-size: clamp(28px, 3.4vw, 44px);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.shelf ul {
+  list-style: none;
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.shelf li {
+  position: relative;
+  min-height: 330px;
+  padding: 20px;
+  border-radius: 30px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  color: #fff;
+  box-shadow:
+    inset 0 1px 0.5px rgba(255, 255, 255, 0.5),
+    inset 0 0 0 0.5px rgba(255, 255, 255, 0.18);
+}
+
+.shelf svg {
+  position: absolute;
+  top: 26px;
+  left: 20px;
+  width: 128px;
+  height: 128px;
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.92);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.shelf li:hover svg {
+  transform: translateY(-4px) rotate(8deg);
+}
+
+.shelf h3 {
+  font-size: 23px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.shelf h3 span {
+  display: block;
+  margin-top: 2px;
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.shelf p {
+  margin-top: 8px;
+  font-size: 15px;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.tag {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 4px 12px;
+  border-radius: 13px;
+  font-size: 13px;
+  font-weight: 600;
+  background: rgba(0, 0, 0, 0.28);
+}
+
+.red {
+  background: linear-gradient(165deg, #b8371b, #5c140c);
+}
+
+.blue {
+  background: linear-gradient(165deg, #1c6fb0, #0b2c5c);
+}
+
+.green {
+  background: linear-gradient(165deg, #2c7a4b, #0f3a2a);
+}
+
+.violet {
+  background: linear-gradient(165deg, #5a4694, #1f1846);
+}
+
+@media (max-width: 980px) {
+  .shelf ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .shelf ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .shelf li {
+    min-height: 200px;
+    padding-left: 128px;
+  }
+
+  .shelf svg {
+    top: 50%;
+    left: 18px;
+    width: 92px;
+    height: 92px;
+    margin-top: -46px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shelf svg {
+    transition: none;
+  }
+}

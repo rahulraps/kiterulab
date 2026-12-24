@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import SoonShelf from "../components/SoonShelf";
 import styles from "./stories.module.css";
 
 export const metadata: Metadata = {
@@ -47,8 +48,8 @@ export default function StoriesPage() {
             </svg>
             Kiteru Lab
           </a>
-          <a href="#phases" className={styles.glass}>
-            All phases
+          <a href="#soon" className={styles.glass}>
+            Coming soon
           </a>
         </header>
         <div className={styles.heroText}>
@@ -69,12 +70,9 @@ export default function StoriesPage() {
             </svg>
           </span>
         </a>
-        <div className={`${styles.card} ${styles.next}`}>
-          <span className={styles.tag}>Soon</span>
-          <h2>Mahabharata</h2>
-          <p>It comes after the Ramayana is complete.</p>
-        </div>
       </section>
+
+      <SoonShelf />
 
       <section className={styles.phases} id="phases">
         <h2>The Ramayana, in twelve phases</h2>

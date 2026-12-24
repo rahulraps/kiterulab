@@ -134,6 +134,7 @@
 
   .shelf li {
     min-height: 200px;
+    padding-top: 54px;
     padding-left: 128px;
   }
 

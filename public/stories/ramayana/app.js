@@ -85,12 +85,12 @@ const SC={fires:{p:['base',...Array.from({length:10},(_,i)=>'f'+i),'br'],near:3,
  ayodhya:{p:['night','lamps','dawn'],near:4,far:900,cam:[[0,-15,4.2],[0,60,16.5],58],sea:0}};
 const FI=Array.from({length:10},(_,i)=>{const a=(-43+86*i/9)*Math.PI/180;return[10.4*Math.sin(a),-1.5+10.4*Math.cos(a)*.92,.6]});
 SC.fires.fl=FI.map(p=>[...p,1.5]);SC.yajna.fl=[[0,9.2,1.12,2.7],[-2.6,7.2,1.42,.42],[2.6,7.2,1.42,.42],[-2.7,11.3,1.42,.42],[2.7,11.3,1.42,.42]];SC.lanka.fl=[];SC.ayodhya.fl=[];
-const NOI=`float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}float fb(vec2 p){float a=.5,s=0.;for(int i=0;i<4;i++){s+=a*n(p);p=p*2.03+17.;a*=.5;}return s;}`;
+const NOI=`float h(vec2 p){uvec2 q=uvec2(ivec2(floor(p)))*uvec2(1597334677u,3812015801u);uint m=(q.x^q.y)*1597334677u;m^=m>>15;m*=2246822519u;m^=m>>13;return float(m>>8)/16777216.;}float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}float fb(vec2 p){float a=.5,s=0.;for(int i=0;i<4;i++){s+=a*n(p);p=p*2.03+17.;a*=.5;}return s;}`;
 const VS=`#version 300 es
 precision highp float;in vec2 a;uniform sampler2D Z;uniform vec2 tn,nf;uniform vec3 mv;uniform vec2 rot;uniform vec4 pr;out vec2 uv;out float zz;out vec3 vp;
 void main(){uv=a;float d=textureLod(Z,vec2(a.x,1.-a.y),0.).r;zz=d;float D=1./mix(1./nf.y,1./nf.x,d);vec3 p=vec3((a*2.-1.)*tn*D,-D);vp=p;p-=mv;p.xz=mat2(cos(rot.x),sin(rot.x),-sin(rot.x),cos(rot.x))*p.xz;p.yz=mat2(cos(rot.y),sin(rot.y),-sin(rot.y),cos(rot.y))*p.yz;float w=-p.z;gl_Position=vec4(p.xy*pr.xy+pr.zw*w,(w*(3000.+.1)-2.*3000.*.1)/(3000.-.1),w);}`;
 const FS=(N)=>`#version 300 es
-precision highp float;in vec2 uv;in float zz;in vec3 vp;out vec4 o;uniform sampler2D ${Array.from({length:N},(_,i)=>'P'+i).join(',')};uniform vec3 W[${N}];uniform float t,fogA,lampF,wz,fcap;uniform vec3 fogC,cu,cw;uniform vec2 nf;
+precision highp float;precision highp int;in vec2 uv;in float zz;in vec3 vp;out vec4 o;uniform sampler2D ${Array.from({length:N},(_,i)=>'P'+i).join(',')};uniform vec3 W[${N}];uniform float t,fogA,lampF,wz,fcap;uniform vec3 fogC,cu,cw;uniform vec2 nf;
 ${NOI}
 vec3 aces(vec3 x){x*=.92;return clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0.,1.);}
 void main(){vec2 u=vec2(uv.x,1.-uv.y);float D=1./mix(1./nf.y,1./nf.x,zz);
@@ -103,7 +103,7 @@ c=aces(c);o=vec4(pow(c,vec3(1./2.2)),1.);}`;
 const VF=`#version 300 es
 precision highp float;in vec2 a;uniform vec3 P;uniform vec2 S;uniform vec3 mv;uniform vec2 rot;uniform vec4 pr;out vec2 q;void main(){q=a*2.-1.;vec3 p=P;p.z+=.35;p.xy+=q*S;p-=mv;p.xz=mat2(cos(rot.x),sin(rot.x),-sin(rot.x),cos(rot.x))*p.xz;p.yz=mat2(cos(rot.y),sin(rot.y),-sin(rot.y),cos(rot.y))*p.yz;float w=-p.z;gl_Position=vec4(p.xy*pr.xy+pr.zw*w,(w*(3000.+.1)-2.*3000.*.1)/(3000.-.1),w);}`;
 const FF=`#version 300 es
-precision highp float;in vec2 q;out vec4 o;uniform float t,sd,I,gd;${NOI}
+precision highp float;precision highp int;in vec2 q;out vec4 o;uniform float t,sd,I,gd;${NOI}
 void main(){vec2 p=q;float y=(p.y+.52)/1.35;float g=exp(-dot(p*vec2(1.25,1.),p*vec2(1.25,1.))*3.2)*.30;
 vec2 w=vec2(p.x*2.6+sd*7.,p.y*2.1-t*1.75+sd*3.);float n1=fb(w),n2=fb(w*2.1+vec2(n1*1.8,-t*.9));
 float x=p.x+(n1-.5)*.62*max(y,0.)+(n(vec2(sd,t*1.3))-.5)*.16*max(y,0.);
@@ -118,7 +118,7 @@ precision highp float;in float al;out vec4 o;uniform vec4 C;void main(){float d=
 const VQ=`#version 300 es
 in vec2 a;out vec2 q;void main(){q=a;gl_Position=vec4(a*2.-1.,0.,1.);}`;
 const FQ=`#version 300 es
-precision highp float;in vec2 q;out vec4 o;uniform float t,v,asp,dk;uniform vec3 C;${NOI}
+precision highp float;precision highp int;in vec2 q;out vec4 o;uniform float t,v,asp,dk;uniform vec3 C;${NOI}
 void main(){vec2 p=vec2((q.x-.5)*asp,q.y-.5);float n1=fb(p*2.2+vec2(t*.07,-t*.05)),n2=fb(p*4.6-vec2(t*.05,t*.09)+n1*1.6);float s=smoothstep(1.-v*1.55,1.55-v*1.55,n1*.55+n2*.55+.12);s=mix(s,1.,smoothstep(.82,1.,v));
 float vg=smoothstep(.35,1.15,length(p*vec2(.82/max(asp,.8)*1.5,1.12)))*.62;vec3 c=C*(.55+n2*.9);float a=clamp(s,0.,1.);float gr=(h(gl_FragCoord.xy*.71+fract(t)*91.)-.5)*.035;
 float A=1.-(1.-a)*(1.-vg)*(1.-dk);o=vec4(c*a*(1.-vg*.5)+gr*.5+.018*(1.-A),A);}`;

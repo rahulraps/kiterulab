@@ -1,60 +1,84 @@
 import type { Metadata } from "next";
-import { OG, PLAY, SITE } from "./site";
+import { ABOUT, OG_HOME, PLAY, SITE, TITLE } from "./site";
 import Link from "next/link";
-import CubeAssembly from "./components/CubeAssembly";
+import GlassCube from "./components/GlassCube";
 import SoonShelf from "./components/SoonShelf";
 import { Mark, Wordmark } from "./components/Logo";
 import styles from "./home.module.css";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
-  openGraph: { title: "Play the Ramayana Story Online, Free", description: "Narrated in Hindi and English. No download.", url: "/", images: [{ url: OG, width: 1200, height: 630 }] },
-  twitter: { card: "summary_large_image", images: [OG] },
+  openGraph: {
+    title: TITLE,
+    description: ABOUT,
+    url: "/",
+    siteName: "Kiteru Lab",
+    type: "website",
+    images: [{ url: OG_HOME, width: 1200, height: 630 }],
+  },
+  twitter: { card: "summary_large_image", title: TITLE, description: ABOUT, images: [OG_HOME] },
 };
 
-const DATA = [
-  { "@context": "https://schema.org", "@type": "Organization", name: "Kiteru Lab", url: SITE, logo: `${SITE}/icon.png` },
-  { "@context": "https://schema.org", "@type": "WebSite", name: "Kiteru Lab", url: SITE, inLanguage: ["en", "hi"] },
-];
-
+const DATA = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${SITE}/#org`,
+      name: "Kiteru Lab",
+      url: `${SITE}/`,
+      logo: `${SITE}/icon.png`,
+      description: ABOUT,
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${SITE}/#site`,
+      name: "Kiteru Lab",
+      alternateName: ["KiteruLab", "kiterulab.com"],
+      url: `${SITE}/`,
+      description: ABOUT,
+      inLanguage: ["en", "hi"],
+      publisher: { "@id": `${SITE}/#org` },
+    },
+  ],
+};
 
 export default function Home() {
   return (
     <div className={styles.page}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(DATA) }} />
-      <div className="dot-grid"></div>
-      <header className={styles.nav}>
-        <Link href="/" className={styles.brand}>
-          <Mark size={34} />
-          <Wordmark height={19} />
-        </Link>
-        <Link href="/stories" className={styles.navLink}>
-          Stories
-        </Link>
-      </header>
 
       <main>
-        <section className={styles.hero}>
-          <div>
-            <h1>Step inside the stories we grew up with.</h1>
-            <p>
-              Told with care, in English and Hindi. Listen, take part, and carry one small lesson
-              into your own day.
-            </p>
-            <div className={styles.actions}>
-              {/* The Ramayana is a static page, so it needs a full page load. */}
-              <a href={PLAY} className={styles.primary}>
-                Begin the Ramayana
-              </a>
-              <Link href="/stories" className={styles.secondary}>
-                See all stories
-              </Link>
+        <div className={styles.sky}>
+          <GlassCube />
+          <header className={styles.nav}>
+            <Link href="/" className={styles.brand}>
+              <Mark size={34} />
+              <Wordmark height={19} />
+            </Link>
+            <Link href="/stories" className={styles.navLink}>
+              Stories
+            </Link>
+          </header>
+          <section className={styles.hero}>
+            <div>
+              <h1>Step inside the stories we grew up with.</h1>
+              <p>
+                Learn and play for free, in English and Hindi. Listen, make your choices, and carry one small lesson
+                into your own day.
+              </p>
+              <div className={styles.actions}>
+                <Link href="/stories" className={styles.primary}>
+                  Explore the stories
+                </Link>
+                {/* The Ramayana is a static page, so it needs a full page load. */}
+                <a href={PLAY} className={styles.secondary}>
+                  Begin with the Ramayana
+                </a>
+              </div>
             </div>
-          </div>
-          <div className={styles.cube}>
-            <CubeAssembly />
-          </div>
-        </section>
+          </section>
+        </div>
 
         <div className={styles.feature}>
           <a href={PLAY} className={styles.ramayana}>
@@ -70,7 +94,9 @@ export default function Home() {
       <footer className={styles.foot}>
         <span>© 2026 Kiteru Lab</span>
         <Link href="/stories/ramayana/story">Ramayana story in English</Link>
-        <Link href="/stories/ramayana/kahani" lang="hi">रामायण की कहानी</Link>
+        <Link href="/stories/ramayana/kahani" lang="hi">
+          रामायण की कहानी
+        </Link>
         <Link href="/stories">Stories</Link>
       </footer>
     </div>

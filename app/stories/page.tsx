@@ -1,20 +1,26 @@
 import type { CSSProperties } from "react";
 import type { Metadata } from "next";
 import SoonShelf from "../components/SoonShelf";
-import { KAHANI, OG, PLAY, STORY } from "../site";
+import { KAHANI, OG_HOME, PLAY, STORY } from "../site";
 import { Mark, Wordmark } from "../components/Logo";
 import styles from "./stories.module.css";
 
-const title = "Kiteru Lab Stories: Ramayana in Hindi and English";
+const title = "Free Story Games to Learn and Play | Kiteru Lab";
 const description =
-  "The stories we grew up with, told with care. Play or read the whole Ramayana in twelve parts, in Hindi and English. Mahabharata and Hanuman Chalisa are coming.";
+  "All the stories on Kiteru Lab, free in Hindi and English. Play or read the whole Ramayana in twelve parts. Mahabharata, Panchatantra and more are coming.";
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: "/stories" },
-  openGraph: { title, description, url: "/stories", images: [{ url: OG, width: 1200, height: 630 }] },
-  twitter: { card: "summary_large_image", title, description, images: [OG] },
+  openGraph: {
+    title,
+    description,
+    url: "/stories",
+    siteName: "Kiteru Lab",
+    images: [{ url: OG_HOME, width: 1200, height: 630 }],
+  },
+  twitter: { card: "summary_large_image", title, description, images: [OG_HOME] },
 };
 
 const PHASES = [
@@ -48,7 +54,7 @@ export default function StoriesPage() {
         </header>
         <div className={styles.heroText}>
           <h1>Kiteru Lab Stories</h1>
-          <p>The stories we grew up with, told with care in English and Hindi.</p>
+          <p>The stories we grew up with, free to learn and play, in English and Hindi.</p>
         </div>
       </section>
 
@@ -71,7 +77,8 @@ export default function StoriesPage() {
       <section className={styles.phases} id="phases">
         <h2>The Ramayana, in twelve phases</h2>
         <p className={styles.lead}>
-          Begin at the beginning, or open any phase. Each one asks you to choose, and gives you one small thing to carry into your own day.
+          Begin at the beginning, or open any phase. Each one asks you to choose, and gives you one small thing to carry
+          into your own day.
         </p>
         <ol className={styles.rail} tabIndex={0}>
           {PHASES.map(([name, note], i) => (
@@ -90,14 +97,15 @@ export default function StoriesPage() {
         </ol>
         <p className={styles.read}>
           Prefer to read? <a href={STORY}>Read the Ramayana story in English</a> or{" "}
-          <a href={KAHANI} lang="hi">रामायण की कहानी हिंदी में पढ़िए</a>.
+          <a href={KAHANI} lang="hi">
+            रामायण की कहानी हिंदी में पढ़िए
+          </a>
+          .
         </p>
       </section>
 
       <footer className={styles.foot}>
-        <p>
-          Based on Valmiki&apos;s Ramayana, using M. N. Dutt&apos;s public-domain translation.
-        </p>
+        <p>Based on Valmiki&apos;s Ramayana, using M. N. Dutt&apos;s public-domain translation.</p>
         <p>© 2026 Kiteru Lab</p>
       </footer>
     </main>

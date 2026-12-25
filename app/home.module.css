@@ -53,17 +53,49 @@
   box-shadow: inset 0 1px 0 #fff, 0 0 0 0.5px rgba(0, 0, 0, 0.14), 0 10px 26px -14px rgba(0, 0, 0, 0.35);
 }
 
+/* The same sky the cube is drawn against, so the two meet without an edge. */
+.sky {
+  position: relative;
+  min-height: min(860px, 100svh);
+  display: flex;
+  flex-direction: column;
+  color: #0f2338;
+  background: linear-gradient(180deg, #7fb6ea, #b7d8f5 45%, #e8f3fc 80%, #fff);
+}
+
+.cube {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.cube canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.7s ease;
+}
+
+/* Shown only where the moving cube cannot run. */
+.cube[data-still] {
+  background: url("/cube.webp") right 6% center / auto 78% no-repeat;
+}
+
 .hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  flex: 1;
+  display: flex;
   align-items: center;
-  gap: 32px;
-  padding-top: clamp(28px, 6vh, 72px);
-  padding-bottom: clamp(36px, 7vh, 76px);
+  padding-top: 24px;
+  padding-bottom: clamp(48px, 9vh, 96px);
+}
+
+.hero > div {
+  width: min(47%, 700px);
 }
 
 .hero h1 {
-  font-size: clamp(44px, 7.2vw, 104px);
+  font-size: clamp(44px, 6vw, 88px);
   line-height: 0.98;
   letter-spacing: -0.05em;
   font-weight: 750;
@@ -75,7 +107,7 @@
   max-width: 46ch;
   font-size: clamp(17px, 1.5vw, 20px);
   line-height: 1.5;
-  color: var(--text-secondary);
+  color: #28425c;
 }
 
 .actions {
@@ -113,12 +145,6 @@
 .secondary {
   background: linear-gradient(180deg, #fff, #f1f0ee);
   box-shadow: inset 0 1px 0 #fff, 0 0 0 0.5px rgba(0, 0, 0, 0.16);
-}
-
-.cube {
-  display: flex;
-  justify-content: center;
-  zoom: 1.5;
 }
 
 .ramayana {
@@ -177,16 +203,23 @@
 }
 
 @media (max-width: 760px) {
-  .hero {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 12px;
+  .sky {
+    min-height: 0;
   }
 
-  .cube {
-    order: -1;
-    justify-content: flex-start;
-    padding-left: 44px;
-    zoom: 0.9;
+  /* Room for the cube, which stands below the words. */
+  .hero {
+    padding-top: 20px;
+    padding-bottom: calc(100vw + 4px);
+  }
+
+  .hero > div {
+    width: 100%;
+  }
+
+  .cube[data-still] {
+    background-position: center bottom;
+    background-size: 100% auto;
   }
 
   .ramayana {

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
+import { ABOUT, SITE, TITLE } from "./site";
 import "./globals.css";
 
 const inter = Inter({
@@ -9,10 +10,10 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.kiterulab.com"),
-  title: "Kiteru Lab: Play the Ramayana Story Online, Free",
-  description:
-    "Step inside the Ramayana. A free, narrated story you play in your browser, in Hindi and English, with twelve parts and choices to make. No download.",
+  metadataBase: new URL(SITE),
+  applicationName: "Kiteru Lab",
+  title: TITLE,
+  description: ABOUT,
 };
 
 export default function RootLayout({

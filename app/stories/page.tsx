@@ -2,6 +2,7 @@ import type { CSSProperties } from "react";
 import type { Metadata } from "next";
 import SoonShelf from "../components/SoonShelf";
 import { KAHANI, OG, PLAY, STORY } from "../site";
+import { Mark, Wordmark } from "../components/Logo";
 import styles from "./stories.module.css";
 
 const title = "Kiteru Lab Stories: Ramayana in Hindi and English";
@@ -38,11 +39,8 @@ export default function StoriesPage() {
         <header className={styles.nav}>
           {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
           <a href="/" className={styles.brand}>
-            <svg width="28" height="28" viewBox="0 0 30 30" fill="none" aria-hidden="true">
-              <rect x="1" y="1" width="28" height="28" rx="8" fill="#F97316" />
-              <path d="M10 15L15 10L20 15L15 20Z" fill="#fff" opacity=".92" />
-            </svg>
-            Kiteru Lab
+            <Mark size={30} />
+            <Wordmark height={17} />
           </a>
           <a href="#soon" className={styles.glass}>
             Coming soon

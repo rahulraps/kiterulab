@@ -26,7 +26,7 @@ const SHEETS=['boon','share','ask','end'];
 function setPhase(n){PH=n;D=PD[n];END=D.end;GATES=D.gates;BE=D.beats;stops=mkStops();VT=n==1?VC:D.segs.slice(0,-1).map((g,i)=>[g.b,FOGN[D.segs[i+1].k]||[.05,.04,.035]]);sawHuman=false;
  try{localStorage.setItem('rmP',n)}catch(e){}try{history.replaceState(null,'',location.pathname+location.search+(n>1?'#phase-'+n:''))}catch(e){}}
 /* move to another phase: the scene fades, its pictures arrive, and the story begins */
-let busy=0;async function go(n,i=0){if(busy)return;busy=1;closeMap(1);if(!entered)enter(true,1);hush();gl=null;document.body.classList.add('jump');$('#dock').classList.add('away');SHEETS.forEach(x=>$('#'+x).classList.remove('on'));lastOn='';wait=1;
+let busy=0;async function go(n,i=0){if(window.PREVIEW&&n>1){window.open('https://www.kiterulab.com/stories/ramayana#phase-'+n,'_blank');return}if(busy)return;busy=1;closeMap(1);if(!entered)enter(true,1);hush();gl=null;document.body.classList.add('jump');$('#dock').classList.add('away');SHEETS.forEach(x=>$('#'+x).classList.remove('on'));lastOn='';wait=1;
  const slow=setTimeout(()=>{$('#ld b').textContent=phName(n);$('#ld').classList.remove('away')},350);await new Promise(f=>setTimeout(f,RM?0:380));
  setPhase(n);text();try{await load(n,1)}catch(e){console.error(e)}
  clearTimeout(slow);$('#ld').classList.add('away');const[t,g]=D.scenes[i];setAt(i?t:0,g);wait=0;busy=0;document.body.classList.remove('jump');if(!i)glide(n==1?.9:.75,1800)}

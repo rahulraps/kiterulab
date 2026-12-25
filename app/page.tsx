@@ -3,6 +3,7 @@ import { OG, PLAY, SITE } from "./site";
 import Link from "next/link";
 import CubeAssembly from "./components/CubeAssembly";
 import SoonShelf from "./components/SoonShelf";
+import { Mark, Wordmark } from "./components/Logo";
 import styles from "./home.module.css";
 
 export const metadata: Metadata = {
@@ -24,11 +25,8 @@ export default function Home() {
       <div className="dot-grid"></div>
       <header className={styles.nav}>
         <Link href="/" className={styles.brand}>
-          <svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true">
-            <rect x="1" y="1" width="28" height="28" rx="8" fill="#F97316" />
-            <path d="M10 15L15 10L20 15L15 20Z" fill="#fff" opacity=".92" />
-          </svg>
-          Kiteru Lab
+          <Mark size={34} />
+          <Wordmark height={19} />
         </Link>
         <Link href="/stories" className={styles.navLink}>
           Stories

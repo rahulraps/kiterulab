@@ -1,5 +1,6 @@
 import story from "./story.json";
 import { KAHANI, OG, PLAY, SITE, STORY } from "../../site";
+import { Mark } from "../../components/Logo";
 import styles from "./story.module.css";
 
 type Pair = [string, string];
@@ -105,7 +106,10 @@ export default function StoryText({ l }: { l: 0 | 1 }) {
     <main className={styles.page} lang={l ? "hi" : "en"}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />
       <nav className={styles.nav} aria-label={l ? "मुख्य" : "Main"}>
-        <a href="/stories">Kiteru Lab Stories</a>
+        <a href="/stories" style={{ display: "inline-flex", alignItems: "center", gap: 10 }}>
+          <Mark size={28} />
+          Kiteru Lab Stories
+        </a>
         <a href={l ? STORY : KAHANI} lang={l ? "en" : "hi"} hrefLang={l ? "en" : "hi"}>
           {COPY.other[l]}
         </a>

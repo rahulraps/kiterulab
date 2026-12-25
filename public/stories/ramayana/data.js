@@ -42,8 +42,10 @@ window.SCENES=[
 [.9,0,"Ravana's penance","रावण का तप"],
 [9.9,0,"Lord Brahma's boon","ब्रह्मा जी का वरदान"],
 [12.9,1,"Golden Lanka","सोने की लंका"],
+[16.7,1,"The gods seek help","देवताओं की विनती"],
 [21.9,1,"The King's prayer","महाराज की प्रार्थना"],
-[30.85,2,"Shri Rama is born","श्री राम का जन्म"]];
+[30.85,2,"Spring in Ayodhya","अयोध्या में वसंत"],
+[35.2,2,"Shri Rama is born","श्री राम का जन्म"]];
 // A phase opens from its card once it has an address here, for example "/stories/ramayana/2"
 window.PHASE_LINKS={};
 window.PHASES=[

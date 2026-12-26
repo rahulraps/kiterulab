@@ -9,12 +9,12 @@ import styles from "./text.module.css";
 
 const tiro = localFont({ src: "../../fonts/tiro-devanagari-hindi.woff2", display: "swap", variable: "--tiro" });
 
-const title = "Hanuman Chalisa: Listen, Sing Along and Read With Meaning";
+const title = "Hanuman Chalisa: Listen, Sing and Read With Meaning";
 const description =
-  "The whole Shri Hanuman Chalisa, free. Hanuman ji sits with you while each word lights up. Listen or read in Hindi and Roman letters, with the meaning of all 40 chaupais in English and Hindi.";
+  "Listen to the full Shri Hanuman Chalisa free, or read it in Hindi and Roman letters, with the meaning of all 40 chaupais in English and Hindi.";
 
 export const metadata: Metadata = {
-  title: `${title} | Kiteru Lab`,
+  title,
   description,
   alternates: { canonical: CHALISA },
   openGraph: { title, description, url: CHALISA, siteName: "Kiteru Lab", type: "website", images: [{ url: OG_CHALISA, width: 1200, height: 630 }] },

@@ -4,12 +4,12 @@ import Finder from "../components/Finder";
 import Footer from "../components/Footer";
 import SoonShelf from "../components/SoonShelf";
 import { IMG, part } from "../feelings";
-import { KAHANI, OG_HOME, STORY } from "../site";
+import { CHALISA, KAHANI, OG_HOME, PLAY, SITE, STORY } from "../site";
 import styles from "./stories.module.css";
 
 const title = "Free Story Games to Learn and Play | Kiteru Lab";
 const description =
-  "All the stories on Kiteru Lab, free in Hindi and English. Play or read the Ramayana, sing the Hanuman Chalisa with its meaning. Mahabharata and more are coming.";
+  "All the stories on Kiteru Lab, free in Hindi and English. Play or read the Ramayana, and sing the Hanuman Chalisa with its meaning. More are coming.";
 
 export const metadata: Metadata = {
   title,
@@ -40,9 +40,39 @@ const PHASES = [
   ["What the city said", "Mata Sita, Lava and Kusha"],
 ];
 
+const DATA = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": `${SITE}/stories#page`,
+      url: `${SITE}/stories`,
+      name: "Stories on Kiteru Lab",
+      description,
+      inLanguage: ["en", "hi"],
+      isPartOf: { "@id": `${SITE}/#site` },
+      mainEntity: {
+        "@type": "ItemList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Ramayana", url: SITE + PLAY },
+          { "@type": "ListItem", position: 2, name: "Shri Hanuman Chalisa", url: SITE + CHALISA },
+        ],
+      },
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Kiteru Lab", item: `${SITE}/` },
+        { "@type": "ListItem", position: 2, name: "Stories", item: `${SITE}/stories` },
+      ],
+    },
+  ],
+};
+
 export default function StoriesPage() {
   return (
     <main className={styles.page}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(DATA) }} />
       <Finder />
       <SoonShelf />
       <section className={styles.phases} id="phases">

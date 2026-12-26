@@ -1,0 +1,19 @@
+# Kiteru Lab
+
+> Kiteru Lab (www.kiterulab.com) is a free website for the stories we grew up with in India, in Hindi and English. The Ramayana can be played as a narrated story or read, and the Shri Hanuman Chalisa can be heard, sung along with, or read with its meaning. Nothing to download.
+
+## Ramayana
+
+- [Play the Ramayana](https://www.kiterulab.com/stories/ramayana): a narrated story in twelve phases, about half an hour, where you make the choices. It runs in the browser on a phone or computer.
+- [Ramayana story in English](https://www.kiterulab.com/stories/ramayana/story): the full story in simple English, in twelve parts, with a lesson from each part and common questions answered.
+- [रामायण की कहानी हिंदी में](https://www.kiterulab.com/stories/ramayana/kahani): the full story in simple Hindi, in twelve parts.
+
+The telling is based on Valmiki's Ramayana, using M. N. Dutt's public-domain translation.
+
+## Shri Hanuman Chalisa
+
+- [Hanuman Chalisa](https://www.kiterulab.com/stories/hanuman-chalisa): all forty chaupais and the dohas by Goswami Tulsidas, in Hindi and Roman letters, with the meaning of every verse in English and Hindi. Words light up as they are sung.
+
+## All stories
+
+- [Stories](https://www.kiterulab.com/stories): everything open now. Mahabharata, Shri Krishna, Panchatantra, and Vikram and Betaal are coming.

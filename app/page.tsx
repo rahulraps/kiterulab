@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { ABOUT, OG_HOME, SITE, TITLE } from "./site";
 import { FEELINGS, IMG, part, wash } from "./feelings";
 import Ask from "./components/Ask";
+import ChalisaCard from "./components/ChalisaCard";
 import Footer from "./components/Footer";
 import SoonShelf from "./components/SoonShelf";
 import styles from "./home.module.css";
@@ -57,6 +58,7 @@ export default function Home() {
           ))}
         </ul>
       </section>
+      <ChalisaCard />
       <SoonShelf />
       <Footer />
     </main>

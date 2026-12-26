@@ -24,20 +24,6 @@ const STORIES: { name: string; hindi: string; note: string; wash: number; gives:
     ),
   },
   {
-    name: "Shri Hanuman Chalisa",
-    hindi: "श्री हनुमान चालीसा",
-    note: "The forty verses of Goswami Tulsidas, to hear and understand line by line.",
-    wash: 4,
-    gives: "strength",
-    art: (
-      <>
-        <circle cx="80" cy="40" r="25" />
-        <path d="M80 15c-12 14-12 36 0 50M80 15c12 14 12 36 0 50M57 31c14 7 32 7 46 0M57 49c14-7 32-7 46 0M80 15V7M75 7h10" />
-        <path d="M59 53l8 8M55 57l8 8-5 5-8-8zM52 65 20 97M58 71l-32 32M18 95l10 10-7 7-10-10z" />
-      </>
-    ),
-  },
-  {
     name: "Shri Krishna",
     hindi: "श्री कृष्ण",
     note: "His childhood in Vrindavan, his flute, and Govardhan.",

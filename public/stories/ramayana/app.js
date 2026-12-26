@@ -8,7 +8,7 @@ const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ss=(a,b,x)=>{x=cl((x-a)/(b-a));r
 const ONE={beats:BEATS,gates:[9.9,27.6],end:37.4,scenes:SCENES,ch:[],fx:[]};PD[1]=ONE;
 let PH=1,D=ONE,END=37.4,GATES=ONE.gates,BE=BEATS,ANS=[],keep=0;const NP=12,num=n=>L?'एक,दो,तीन,चार,पाँच,छह,सात,आठ,नौ,दस,ग्यारह,बारह'.split(',')[n-1]:'one,two,three,four,five,six,seven,eight,nine,ten,eleven,twelve'.split(',')[n-1];
 const ORD='पहला,दूसरा,तीसरा,चौथा,पाँचवाँ,छठा,सातवाँ,आठवाँ,नौवाँ,दसवाँ,ग्यारहवाँ,बारहवाँ'.split(',');const phName=n=>(L?ORD[n-1]+' पड़ाव: ':'Phase '+num(n)+': ')+PHASES[n-1][L];
-let gate=TEST?9:0,sawHuman=false,named=new Set(),immortalAsked=false,shareStep=0,entered=false;
+let fromLink=/phase-\d/.test(location.hash),gate=TEST?9:0,sawHuman=false,named=new Set(),immortalAsked=false,shareStep=0,entered=false;
 
 /* ---------- text ---------- */
 const T=k=>TX[k][L],HTML=e=>{document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T(e.dataset.t));document.querySelectorAll('[data-h]').forEach(e=>e.innerHTML=T(e.dataset.h))};
@@ -26,12 +26,20 @@ const SHEETS=['boon','share','ask','end'];
 function setPhase(n){for(const x in born)delete born[x];PH=n;D=PD[n];END=D.end;GATES=D.gates;BE=D.beats;stops=mkStops();VT=n==1?VC:D.segs.slice(0,-1).map((g,i)=>[g.b,FOGN[D.segs[i+1].k]||[.05,.04,.035]]);sawHuman=false;
  try{localStorage.setItem('rmP',n)}catch(e){}try{history.replaceState(null,'',location.pathname+location.search+(n>1?'#phase-'+n:''))}catch(e){}}
 /* move to another phase: the scene fades, its pictures arrive, and the story begins */
-let busy=0;async function go(n,i=0){if(window.PREVIEW&&n>1){window.open('https://www.kiterulab.com/stories/ramayana#phase-'+n,'_blank');return}if(busy)return;busy=1;closeMap(1);if(!entered)enter(true,1);hush();gl=null;document.body.classList.add('jump');$('#dock').classList.add('away');SHEETS.forEach(x=>$('#'+x).classList.remove('on'));lastOn='';wait=1;
+let busy=0;async function go(n,i=0){if(window.PREVIEW&&n>1){window.open('https://www.kiterulab.com/stories/ramayana#phase-'+n,'_blank');return}if(busy)return;busy=1;closeMap(1);if(!entered)enter(snd0,1);hush();gl=null;document.body.classList.add('jump');$('#dock').classList.add('away');SHEETS.forEach(x=>$('#'+x).classList.remove('on'));lastOn='';wait=1;
  const slow=setTimeout(()=>{$('#ld b').textContent=phName(n);$('#ld').classList.remove('away')},350);await new Promise(f=>setTimeout(f,RM?0:380));
  setPhase(n);text();try{await load(n,1)}catch(e){console.error(e)}
  clearTimeout(slow);$('#ld').classList.add('away');const[t,g]=D.scenes[i];setAt(i?t:0,g);wait=0;busy=0;document.body.classList.remove('jump');if(!i)glide(n==1?.9:.75,1800)}
 const sceneAt=t=>{let k=0;D.scenes.forEach((s,i)=>{if(t>=s[0]-(PH==1&&i!=1?1.3:.5))k=i});return k};
-function titleUI(){$('#lt').textContent=PH==1?T('intro'):phName(PH);$('#ent').textContent=T(PH==1?'enter':'cont');$('#ld b').textContent=phName(PH)}
+/* the opening: begin at the beginning, go on from where you stopped, or choose what you need today */
+const FEEL=[[7,'Courage','साहस',0],[6,'Friendship','मित्रता',1],[4,'Devotion','भक्ति',2],[3,'Keeping a promise','वचन निभाना',3],[11,'Hope','आशा',4]];let snd0=true;
+const washTo=i=>document.querySelectorAll('#wash i').forEach((e,k)=>e.classList.toggle('on',k==i));
+function titleUI(){$('#ld b').textContent=phName(PH);if(entered)return;$('#lt').textContent=L?'आप कहाँ से आरंभ करना चाहेंगे?':'Where would you like to begin?';
+ $('#entq').innerHTML=`<svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="${snd0?'M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11':'M16 9.5l5 5M21 9.5l-5 5'}"/></svg>${snd0?(L?'आवाज़ के साथ':'With sound'):(L?'बिना आवाज़':'Without sound')}`;$('#entq').setAttribute('aria-pressed',!snd0);
+ const f=FEEL.find(x=>x[0]==PH),row=(n,b,s,w,c)=>`<button data-n="${n}" data-w="${w}"${c?` id="ent" class="first"`:''}><img src="img/c${n}.jpg" alt=""><div><b>${b}</b><span>${s}</span></div>${c?'<div id="pb"><i></i></div>':''}</button>`,st=L?'आरंभ से':'From the beginning',w=$('#pb i')?$('#pb i').style.width:'';
+ $('#start').innerHTML=(PH==1?row(1,st,PHASES[0][L],0,1):row(PH,(f?f[1+L]+': ':'')+PHASES[PH-1][L],fromLink?PHASES[PH-1][2+L]:(L?'जहाँ आप रुके थे, वहीं से':'Go on from where you stopped'),f?f[3]:0,1)+row(1,st,PHASES[0][L],0))+FEEL.filter(x=>x[0]!=PH).map(x=>row(x[0],x[1+L],PHASES[x[0]-1][L],x[3])).join('');if(w)$('#pb i').style.width=w;washTo(f?f[3]:0)}
+$('#start').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const n=+b.dataset.n;n==PH?enter(snd0):go(n)});
+for(const v of['pointerover','focusin'])$('#start').addEventListener(v,e=>{const b=e.target.closest('button');b&&washTo(+b.dataset.w)});
 function endUI(){const e=D.e,h=x=>x[L];$('#endh').textContent=e?h(e.q):T(sawHuman?'endh2':'endh');$('#endp').textContent=e?h(e.p):T('endp');$('#enda').innerHTML=e?`<b>${L?'आज:':'Today:'}</b> ${h(e.a)}`:T('enda');$('#endmap').textContent=PH<NP?(L?'आगे: ':'Next: ')+PHASES[PH][L]:T('all')}
 $('#lang').onclick=()=>{L=1-L;try{localStorage.setItem('rmL',L)}catch(e){}hush();text();spoken=null};
 document.querySelectorAll('.glass').forEach(g=>g.addEventListener('pointermove',e=>{const r=g.getBoundingClientRect();g.style.setProperty('--gx',e.clientX-r.left+'px');g.style.setProperty('--gy',e.clientY-r.top+'px')}));
@@ -559,13 +567,13 @@ $('#snd').onclick=()=>{setSnd(!on);if(!on&&vo){const d=voEnd;hush();voEnd=d;voT=
 
 /* ---------- start ---------- */
 function enter(s,q){setSnd(s);entered=true;$('#load').classList.add('off');document.body.style.overflowY='';if(!q)glide(PH==1?.9:.75,2600)}
-$('#ent').onclick=()=>enter(true);$('#entq').onclick=()=>enter(false);
+$('#entq').onclick=()=>{snd0=!snd0;titleUI();if($('#load').classList.contains('rdy'))$('#start').classList.add('rdy')};
 history.scrollRestoration='manual';{const h=+(location.hash.match(/phase-(\d+)/)||[])[1]||+q.get('ph')||0;let p=0;try{p=+localStorage.getItem('rmP')}catch(e){}const n=h||(TEST?1:p)||1;setPhase(n>=1&&n<=NP?n:1);ANS=D.ch.map(()=>({p:0,ps:0,n:0,at:0}))}text();size();fit();if(!TEST){scrollTo(0,0);document.body.style.overflowY='hidden'}
 (async()=>{let ok=!!G;try{if(ok)await init()}catch(e){console.error(e);ok=false}
  if(!ok){cv.style.display='none';document.body.style.background='#0b0908';if(G)return fail()}
- $('#load').classList.add('rdy');
+ $('#load').classList.add('rdy');$('#start').classList.add('rdy');
  if(TEST){entered=true;const t=+q.get('t');gate=q.has('gate')?+q.get('gate'):GATES.filter(g=>g<t-.001).length;ANS=D.ch.map((c,i)=>i<gate?{p:1,ps:1,n:9,done:1,at:0}:{p:+(q.get('p')||0),ps:+(q.get('p')||0),n:Math.round(+(q.get('p')||0)*c.o.length),at:0});askUI();if(q.has('names')){immortalAsked=true;for(let i=0;i<+q.get('names');i++)named.add(i);boonUI()}shareStep=+(q.get('sh')||0);shareUI();$('#load').style.display='none';size();ui(t);draw(t,+(q.get('c')||3));G.finish();window.__net=l=>setNet(l);window.__draw=(t,c=3,b=99,o={})=>{TB=b;for(const x in born)delete born[x];if(o.names!=null){named.clear();for(let i=0;i<o.names;i++)named.add(i)}if(o.share!=null)shareStep=o.share;if(o.gate!=null)gate=o.gate;cur=t;const n=GATES.filter(g=>g<t-.001).length;if(PH>1){gate=o.gate??n;ANS=D.ch.map((c,i)=>i<n?{p:1,ps:1,n:9,done:1,at:0}:{p:0,ps:0,n:0,at:0});if(o.ans)Object.assign(ANS[o.ans[0]],o.ans[1])}ui(t);draw(t,c);G.finish()};document.querySelectorAll('.sheet,#dock').forEach(e=>e.style.transition='none');if(q.has('map'))openMap({currentTarget:$('#mapb')});window.__ready=true}
  else{$('#ent').focus({preventScroll:true});requestAnimationFrame(frame)}})();
-function fail(){for(const k in SC)SC[k].dead=1;cv.style.display='none';$('#load').classList.add('rdy');const f=(now)=>{requestAnimationFrame(f);if(gl){const k=cl((now-gl.s)/gl.ms);scrollTo(0,mix(gl.a,gl.b,k));if(k==1)gl=null}tgt=cur=cl(scrollY/U(),0,maxT());ui(cur);flat(cur);sound(cur)};requestAnimationFrame(f)}
+function fail(){for(const k in SC)SC[k].dead=1;cv.style.display='none';$('#load').classList.add('rdy');$('#start').classList.add('rdy');const f=(now)=>{requestAnimationFrame(f);if(gl){const k=cl((now-gl.s)/gl.ms);scrollTo(0,mix(gl.a,gl.b,k));if(k==1)gl=null}tgt=cur=cl(scrollY/U(),0,maxT());ui(cur);flat(cur);sound(cur)};requestAnimationFrame(f)}
 window.__go=go;window.__D=()=>({PH,D,ANS,GATES,END});window.__state=()=>({ph:PH,wait,ans:ANS.map(a=>+a.ps.toFixed(2)),cur:+cur.toFixed(2),gate,named:named.size,shareStep,auto,spoken,vo:vo&&vo.src.split('/').slice(-2).join('/')});
 })();

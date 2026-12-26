@@ -1,0 +1,27 @@
+.foot {
+  margin: 80px clamp(18px, 4vw, 56px) 0;
+  padding: 26px 0 36px;
+  border-top: 1px solid rgba(23, 17, 13, 0.14);
+  font-size: 16px;
+  color: #57504a;
+}
+
+.foot nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px 28px;
+  margin-top: 10px;
+}
+
+.foot a {
+  padding: 10px 0;
+  color: inherit;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.foot a:hover {
+  color: #17110d;
+}

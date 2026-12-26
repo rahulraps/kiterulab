@@ -1,15 +1,17 @@
 import type { ReactNode } from "react";
+import { wash } from "../feelings";
 import styles from "./SoonShelf.module.css";
 
 const spokes = Array.from({ length: 16 }, (_, i) => i * 22.5);
 
 /* One line drawing per story, all on a 120 x 120 grid. */
-const STORIES: { name: string; hindi: string; note: string; tone: string; art: ReactNode }[] = [
+const STORIES: { name: string; hindi: string; note: string; wash: number; gives: string; art: ReactNode }[] = [
   {
     name: "Mahabharata",
     hindi: "महाभारत",
     note: "Dharma in the hardest hour, and Shri Krishna's words to Arjuna.",
-    tone: styles.red,
+    wash: 0,
+    gives: "doing what is right",
     art: (
       <>
         <circle cx="60" cy="60" r="50" />
@@ -25,7 +27,8 @@ const STORIES: { name: string; hindi: string; note: string; tone: string; art: R
     name: "Shri Hanuman Chalisa",
     hindi: "श्री हनुमान चालीसा",
     note: "The forty verses of Goswami Tulsidas, to hear and understand line by line.",
-    tone: styles.saffron,
+    wash: 4,
+    gives: "strength",
     art: (
       <>
         <circle cx="80" cy="40" r="25" />
@@ -38,7 +41,8 @@ const STORIES: { name: string; hindi: string; note: string; tone: string; art: R
     name: "Shri Krishna",
     hindi: "श्री कृष्ण",
     note: "His childhood in Vrindavan, his flute, and Govardhan.",
-    tone: styles.blue,
+    wash: 3,
+    gives: "joy",
     art: (
       <>
         <path d="M22 104 98 28M29 110l76-76M22 104c-2 5 2 9 7 6M98 28c5-3 10 2 7 6" />
@@ -53,7 +57,8 @@ const STORIES: { name: string; hindi: string; note: string; tone: string; art: R
     name: "Panchatantra",
     hindi: "पंचतंत्र",
     note: "Vishnu Sharma's wise tales about friendship and good sense.",
-    tone: styles.green,
+    wash: 1,
+    gives: "good sense",
     art: (
       <>
         <path d="M18 78c10-34 40-46 66-34l20-6-12 16c4 26-16 44-42 44H30l-16 10 4-30z" />
@@ -66,7 +71,8 @@ const STORIES: { name: string; hindi: string; note: string; tone: string; art: R
     name: "Vikram and Betaal",
     hindi: "विक्रम और बेताल",
     note: "King Vikramaditya, and a question of justice every night.",
-    tone: styles.violet,
+    wash: 2,
+    gives: "justice",
     art: (
       <>
         <circle cx="84" cy="32" r="18" />
@@ -83,15 +89,14 @@ export default function SoonShelf() {
       <h2 id="soon-title">Coming soon</h2>
       <ul>
         {STORIES.map((s) => (
-          <li key={s.name} className={s.tone}>
+          <li key={s.name} style={{ backgroundImage: wash(s.wash) }}>
+            <span>For {s.gives}</span>
+            <h3>{s.name}</h3>
+            <b lang="hi">{s.hindi}</b>
+            <p>{s.note}</p>
             <svg viewBox="0 0 120 120" aria-hidden="true">
               {s.art}
             </svg>
-            <span className={styles.tag}>Soon</span>
-            <h3>
-              {s.name} <span lang="hi">{s.hindi}</span>
-            </h3>
-            <p>{s.note}</p>
           </li>
         ))}
       </ul>

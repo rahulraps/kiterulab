@@ -17,6 +17,7 @@
 }
 
 .shelf li {
+  position: relative;
   display: flex;
   flex-direction: column;
   min-height: 400px;
@@ -27,9 +28,37 @@
   box-shadow: inset 0 0 0 1px rgba(23, 17, 13, 0.06);
 }
 
+.shelf .lock {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  color: #17110d;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: inset 0 1px 0 #fff, 0 8px 20px -10px rgba(23, 17, 13, 0.6);
+}
+
+.shelf .lock svg {
+  position: static;
+  width: 23px;
+  height: 23px;
+  margin: 0;
+  align-self: center;
+  stroke: currentColor;
+  stroke-width: 2.1;
+}
+
 .shelf span {
   font-size: 16px;
   font-weight: 600;
+}
+
+.shelf span + span {
+  padding-right: 54px;
 }
 
 .shelf h3 {

@@ -1,6 +1,8 @@
 import story from "./story.json";
 import { KAHANI, OG, PLAY, SITE, STORY } from "../../site";
-import { Mark } from "../../components/Logo";
+import { wash } from "../../feelings";
+import Header from "../../components/Header";
+import Wash from "../../components/Wash";
 import styles from "./story.module.css";
 
 type Pair = [string, string];
@@ -105,23 +107,24 @@ export default function StoryText({ l }: { l: 0 | 1 }) {
   return (
     <main className={styles.page} lang={l ? "hi" : "en"}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />
-      <nav className={styles.nav} aria-label={l ? "मुख्य" : "Main"}>
-        <a href="/stories" style={{ display: "inline-flex", alignItems: "center", gap: 10 }}>
-          <Mark size={28} />
-          Kiteru Lab Stories
-        </a>
-        <a href={l ? STORY : KAHANI} lang={l ? "en" : "hi"} hrefLang={l ? "en" : "hi"}>
-          {COPY.other[l]}
-        </a>
-      </nav>
-      <header className={styles.hero}>
-        <h1>{COPY.h1[l]}</h1>
-        <p>{COPY.lead[l]}</p>
-        <p className={styles.dim}>{COPY.about[l]}</p>
-        <a className={styles.go} href={PLAY}>
-          {COPY.play[l]}
-        </a>
-      </header>
+      <div className={styles.top}>
+        <div className={styles.back}>
+          <Wash index={0} />
+        </div>
+        <Header>
+          <a href={l ? STORY : KAHANI} lang={l ? "en" : "hi"} hrefLang={l ? "en" : "hi"}>
+            {COPY.other[l]}
+          </a>
+        </Header>
+        <header className={styles.hero}>
+          <h1>{COPY.h1[l]}</h1>
+          <p>{COPY.lead[l]}</p>
+          <p>{COPY.about[l]}</p>
+          <a className={styles.go} href={PLAY}>
+            {COPY.play[l]}
+          </a>
+        </header>
+      </div>
       <section className={styles.toc}>
         <h2>{COPY.parts[l]}</h2>
         <ol>
@@ -168,7 +171,7 @@ export default function StoryText({ l }: { l: 0 | 1 }) {
                 </div>
               ),
             )}
-            <div className={styles.lesson}>
+            <div className={styles.lesson} style={{ backgroundImage: wash(s.n % 5) }}>
               <b>{s.q[l]}</b>
               <p>{s.p[l]}</p>
               <p>

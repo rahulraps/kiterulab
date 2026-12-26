@@ -1,154 +1,100 @@
 .shelf {
-  padding: 64px clamp(18px, 4vw, 56px) 0;
+  padding: clamp(56px, 7vw, 88px) clamp(18px, 4vw, 56px) 0;
 }
 
 .shelf > h2 {
-  font-size: clamp(28px, 3.4vw, 44px);
-  letter-spacing: -0.03em;
+  font-size: clamp(30px, 3.2vw, 44px);
   line-height: 1.1;
+  letter-spacing: -0.04em;
 }
 
 .shelf ul {
   list-style: none;
-  margin-top: 24px;
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 14px;
+  margin-top: 26px;
 }
 
-/* Two wide cards, then three */
 .shelf li {
-  grid-column: span 2;
-  position: relative;
-  min-height: 330px;
-  padding: 20px;
-  border-radius: 30px;
-  overflow: hidden;
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
-  color: #fff;
-  box-shadow:
-    inset 0 1px 0.5px rgba(255, 255, 255, 0.5),
-    inset 0 0 0 0.5px rgba(255, 255, 255, 0.18);
+  min-height: 400px;
+  padding: 24px 22px 20px;
+  border-radius: 32px;
+  color: #17110d;
+  background-size: 100% 100%;
+  box-shadow: inset 0 0 0 1px rgba(23, 17, 13, 0.06);
 }
 
-.shelf li:nth-child(-n + 2) {
-  grid-column: span 3;
-}
-
-.shelf svg {
-  position: absolute;
-  top: 26px;
-  left: 20px;
-  width: 128px;
-  height: 128px;
-  fill: none;
-  stroke: rgba(255, 255, 255, 0.92);
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.shelf li:hover svg {
-  transform: translateY(-4px) rotate(8deg);
+.shelf span {
+  font-size: 16px;
+  font-weight: 600;
 }
 
 .shelf h3 {
-  font-size: 23px;
-  line-height: 1.2;
-  letter-spacing: -0.02em;
+  margin-top: 8px;
+  font-size: clamp(24px, 1.9vw, 29px);
+  line-height: 1.1;
+  letter-spacing: -0.035em;
 }
 
-.shelf h3 span {
-  display: block;
-  margin-top: 2px;
-  font-size: 17px;
-  font-weight: 500;
-  letter-spacing: 0;
-  color: rgba(255, 255, 255, 0.86);
+.shelf b {
+  margin-top: 4px;
+  font-size: 18px;
+  font-weight: 600;
 }
 
 .shelf p {
-  margin-top: 8px;
-  font-size: 15px;
-  line-height: 1.45;
-  color: rgba(255, 255, 255, 0.88);
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
 }
 
-.tag {
-  position: absolute;
-  top: 16px;
-  right: 16px;
-  padding: 4px 12px;
-  border-radius: 13px;
-  font-size: 13px;
-  font-weight: 600;
-  background: rgba(0, 0, 0, 0.28);
+.shelf svg {
+  width: 104px;
+  height: 104px;
+  margin-top: auto;
+  align-self: flex-end;
+  fill: none;
+  stroke: #fff;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
-.red {
-  background: linear-gradient(165deg, #b8371b, #5c140c);
-}
-
-.saffron {
-  background: linear-gradient(165deg, #cf5a08, #7a2a04);
-}
-
-.blue {
-  background: linear-gradient(165deg, #1c6fb0, #0b2c5c);
-}
-
-.green {
-  background: linear-gradient(165deg, #2c7a4b, #0f3a2a);
-}
-
-.violet {
-  background: linear-gradient(165deg, #5a4694, #1f1846);
-}
-
-@media (max-width: 980px) {
+@media (max-width: 1080px) {
   .shelf ul {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .shelf li,
-  .shelf li:nth-child(-n + 2) {
-    grid-column: auto;
-  }
-
-  .shelf li:first-child {
-    grid-column: 1 / -1;
-  }
-}
-
-@media (max-width: 520px) {
-  .shelf ul {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .shelf li:first-child {
-    grid-column: auto;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
   }
 
   .shelf li {
-    min-height: 200px;
-    padding-top: 54px;
-    padding-left: 128px;
+    grid-column: span 2;
+    min-height: 360px;
   }
 
-  .shelf svg {
-    top: 50%;
-    left: 18px;
-    width: 92px;
-    height: 92px;
-    margin-top: -46px;
+  .shelf li:nth-child(-n + 2) {
+    grid-column: span 3;
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (max-width: 760px) {
+  .shelf li,
+  .shelf li:nth-child(-n + 2) {
+    grid-column: 1 / -1;
+    position: relative;
+    min-height: 0;
+    padding: 20px 112px 26px 20px;
+    border-radius: 28px;
+    background-size: 100% 150%;
+  }
+
   .shelf svg {
-    transition: none;
+    position: absolute;
+    right: 18px;
+    bottom: 18px;
+    width: 80px;
+    height: 80px;
   }
 }

@@ -1,78 +1,87 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { FEELINGS, IMG, part } from "../feelings";
+import { useState } from "react";
+import { FEELINGS, part, wash } from "../feelings";
+import { CHOICES } from "./choices";
+import Header, { StoriesCapsule } from "./Header";
+import { Lock, SOON } from "./soon";
 import Wash from "./Wash";
-import Header from "./Header";
 import styles from "./Ask.module.css";
 
-/** The home page question. It walks through the feelings once by itself, until someone chooses. */
+/** The home page question: choose a story by its name. The ones still being made are shown locked. */
 export default function Ask() {
   const [index, setIndex] = useState(0);
-  const [held, setHeld] = useState(false);
-  const now = FEELINGS[index];
-
-  useEffect(() => {
-    if (held || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const id = setTimeout(() => {
-      const next = (index + 1) % FEELINGS.length;
-      setIndex(next);
-      if (!next) setHeld(true);
-    }, 4200);
-    return () => clearTimeout(id);
-  }, [index, held]);
-
-  const hold = () => setHeld(true);
+  const now = CHOICES[index];
+  const words = (
+    <span className={styles.words}>
+      {!now.open && <span>Coming soon</span>}
+      <b>{now.name}</b>
+      <span>{now.note}</span>
+    </span>
+  );
 
   return (
     <div className={styles.top}>
       <Wash index={now.wash} />
       <Header>
-        { }
-        <a href="/stories">Stories</a>
+        <StoriesCapsule />
       </Header>
-      <section className={styles.ask} onPointerEnter={hold} onFocus={hold}>
+      <section className={styles.ask}>
         <h1>Which story do you need today?</h1>
         <div className={styles.card}>
-          <p>
-            I want a story about <b>{now.key}</b>
-          </p>
-          <div className={styles.chips} role="group" aria-label="Choose a feeling">
-            {FEELINGS.map((f, i) => (
-              <button
-                key={f.key}
-                type="button"
-                aria-pressed={i === index}
-                onClick={() => {
-                  hold();
-                  setIndex(i);
-                }}
-              >
-                {f.label}
+          <div className={styles.chips} role="group" aria-label="Choose a story">
+            {CHOICES.map((c, i) => (
+              <button key={c.name} type="button" aria-pressed={i === index} data-locked={!c.open || undefined} onClick={() => setIndex(i)}>
+                {!c.open && <Lock />}
+                {c.name}
+                {!c.open && <span className={styles.hidden}>, coming soon</span>}
               </button>
             ))}
           </div>
+          {index === 0 && (
+            <>
+              <p id="about">I want a story about</p>
+              <ul className={styles.about} aria-labelledby="about">
+                {FEELINGS.map((f) => (
+                  <li key={f.key}>
+                    {/* The Ramayana is a static page, so it needs a full page load. */}
+                    <a href={part(f.part)}>{f.label}</a>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
         </div>
-        {/* The Ramayana is a static page, so it needs a full page load. */}
-        <a className={styles.answer} href={part(now.part)} aria-live={held ? "polite" : "off"}>
-          <span className={styles.pictures} aria-hidden="true">
-            {FEELINGS.map((f, i) => (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img key={f.key} src={`${IMG}/c${f.part}.jpg`} alt="" width={640} height={400} data-on={i === index || undefined} />
-            ))}
-          </span>
-          <span className={styles.words}>
-            <span>Ramayana, phase {now.part}</span>
-            <b>{now.name}</b>
-            <span>{now.note}</span>
-          </span>
-          <span className={styles.play}>
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M7.5 4.5v15l12-7.5z" />
-            </svg>
-            <span>Play</span>
-          </span>
-        </a>
+        <div aria-live="polite" className={styles.live}>
+          {now.open ? (
+            <a className={styles.answer} href={now.open.href}>
+              <span className={styles.pictures}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img key={now.name} src={now.open.img} alt="" width={1280} height={800} />
+              </span>
+              {words}
+              <span className={styles.play}>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7.5 4.5v15l12-7.5z" />
+                </svg>
+                <span>{now.open.go}</span>
+              </span>
+            </a>
+          ) : (
+            <div className={styles.answer} data-locked>
+              <span className={styles.pictures} style={{ backgroundImage: wash(now.wash) }}>
+                <svg key={now.name} viewBox="0 0 120 120" aria-hidden="true">
+                  {SOON.find((s) => s.name === now.name)?.art}
+                </svg>
+              </span>
+              {words}
+              <span className={styles.play}>
+                <Lock />
+                <span>Locked for now</span>
+              </span>
+            </div>
+          )}
+        </div>
         <p className={styles.free}>Learn and play for free, in Hindi and English.</p>
       </section>
     </div>

@@ -183,7 +183,7 @@ function Scene({ avatar, place, small = false }: { avatar: Avatar; place: Place;
 }
 
 /* The parts of YouTube's own player that we use. */
-type Player = { playVideo(): void; pauseVideo(): void; seekTo(s: number, ahead: boolean): void; getCurrentTime(): number; destroy(): void };
+type Player = { playVideo(): void; pauseVideo(): void; seekTo(s: number, ahead: boolean): void; getCurrentTime(): number; getPlayerState(): number; destroy(): void };
 type YouTube = { Player: new (el: HTMLElement, o: object) => Player };
 declare global {
   interface Window {
@@ -298,6 +298,7 @@ export default function Chalisa() {
     if (step !== 3 || voice !== "lata" || !screen.current) return;
     let gone = false;
     let made: Player | null = null;
+    let late = 0;
     const spot = document.createElement("div");
     screen.current.append(spot);
     youTube()
@@ -316,6 +317,8 @@ export default function Chalisa() {
             },
             onStateChange: (e: { data: number }) => {
               if (e.data === 1) {
+                clearTimeout(late);
+                setBroken(false);
                 setPlaying(true);
                 setEnded(false);
               }
@@ -325,7 +328,15 @@ export default function Chalisa() {
                 setEnded(true);
               }
             },
-            onError: () => setBroken(true),
+            // YouTube sometimes reports an error and then plays, so give it a moment.
+            onError: () => {
+              clearTimeout(late);
+              late = window.setTimeout(() => {
+                if (made?.getPlayerState?.() === 1) return;
+                setPlaying(false);
+                setBroken(true);
+              }, 3000);
+            },
           },
         });
       })
@@ -333,6 +344,7 @@ export default function Chalisa() {
     const box = screen.current;
     return () => {
       gone = true;
+      clearTimeout(late);
       player.current = null;
       made?.destroy?.();
       box.replaceChildren();

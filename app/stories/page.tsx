@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import ChalisaCard from "../components/ChalisaCard";
 import Finder from "../components/Finder";
 import Footer from "../components/Footer";
 import SoonShelf from "../components/SoonShelf";
@@ -45,7 +44,6 @@ export default function StoriesPage() {
   return (
     <main className={styles.page}>
       <Finder />
-      <ChalisaCard />
       <SoonShelf />
       <section className={styles.phases} id="phases">
         <h2>The Ramayana, in twelve phases</h2>

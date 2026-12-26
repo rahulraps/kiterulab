@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { KAHANI, STORY } from "../site";
+import { CHALISA, KAHANI, STORY } from "../site";
 import styles from "./Footer.module.css";
 
 export default function Footer() {
@@ -12,6 +12,7 @@ export default function Footer() {
         <Link href={KAHANI} lang="hi">
           रामायण की कहानी
         </Link>
+        <Link href={CHALISA}>Hanuman Chalisa</Link>
         <Link href="/stories">Stories</Link>
       </nav>
     </footer>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ChalisaCard from "../components/ChalisaCard";
 import Finder from "../components/Finder";
 import Footer from "../components/Footer";
 import SoonShelf from "../components/SoonShelf";
@@ -9,7 +10,7 @@ import styles from "./stories.module.css";
 
 const title = "Free Story Games to Learn and Play | Kiteru Lab";
 const description =
-  "All the stories on Kiteru Lab, free in Hindi and English. Play or read the whole Ramayana in twelve parts. Mahabharata, Panchatantra and more are coming.";
+  "All the stories on Kiteru Lab, free in Hindi and English. Play or read the Ramayana, sing the Hanuman Chalisa with its meaning. Mahabharata and more are coming.";
 
 export const metadata: Metadata = {
   title,
@@ -44,6 +45,7 @@ export default function StoriesPage() {
   return (
     <main className={styles.page}>
       <Finder />
+      <ChalisaCard />
       <SoonShelf />
       <section className={styles.phases} id="phases">
         <h2>The Ramayana, in twelve phases</h2>
